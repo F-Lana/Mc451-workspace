@@ -1,34 +1,5 @@
 # V2V Course Workspace
 
-**One VS Code folder for everything you write and build this term.**
-
-This is a GitHub template repository for MC 451 and MC 501 at SIUE. You make your own
-copy, open it in VS Code, and keep your journals, reading notes, project files, and
-drafts in one place, version-controlled with Git.
-
-Everything here is plain Markdown and plain files. No wiki plugins, no graph views, no
-second app to learn. Your work is readable anywhere and it stays yours after the course
-ends.
-
-## Set it up
-
-**1. Make your copy.** Click **Use this template**, then **Create a new repository**.
-Name it something like `mc451-workspace`. Private is fine.
-
-**2. Clone it into VS Code.** Open the Command Palette (`Ctrl/Cmd+Shift+P`), run
-**Git: Clone**, paste your repository URL, and pick a location you will remember, for
-example `Documents/MC451/`. VS Code offers to open the folder. Say yes.
-
-**3. Install the recommended extensions.** VS Code prompts you the first time you open
-the folder. Click **Install**. They are pinned in `.vscode/extensions.json` so the whole
-class works in the same environment.
-
-**4. Start your first journal entry.** Copy `_templates/journal-entry.md` into
-`01_Journal/`, rename it for the week, and write.
-
-Step-by-step walkthrough with screenshots:
-<https://aura-lab-siue.github.io/v2v-hub/resources/workspace-setup.html>
-
 ## What is in here
 
 ```
