@@ -1,7 +1,7 @@
 # Codebook: Boundary Policing in YouTube Comments on Political Commentators' Videos
 
 **Author:** Funmi Osibogun
-**Version:** 0.2 (frozen as 1.0 on <date, before the full coding pass>)
+**Version:** 0.3 (frozen as 1.0 before the full coding pass)
 **Date:** 2026-11-09
 
 ---
@@ -15,9 +15,8 @@ channels (Aba N Preach, Destiny through the destinyhqclips channel, Hasan Piker,
 Asmongold TV) that discuss two widely followed 2026 cases, the Cornell 7 sexual assault
 allegations and the Lindsay Clancy murder trial. The cases are a shared prompt that every
 audience reacts to; the study codes what the communities say, not the facts of the cases.
-The videos were posted between <first upload date> and <last upload date>, 2026, and the
-comments were collected on <collection dates>, with each collection date logged beside its
-comment.
+The videos were posted between September 2 and October 6, 2026. All comments are collected
+on one day, and the collection date is logged beside each comment.
 
 - **RQ1:** How often do comments under these four channels' videos on the two cases police
   group boundaries, and does that rate differ across the channels' audiences?
@@ -45,7 +44,7 @@ posted two videos on the same case, the earlier upload is sampled.
 | Aba N Preach | none | dwKOTBzHhD0, UX561sqJcMQ |
 | Destiny (destinyhqclips) | ak_6dRG82wM | P7FSGdoiSLw |
 | Hasan Piker | mS9XuD8FI-Y | OElMt8EW-Q4 |
-| Asmongold TV | <earlier of 5X7r979752o and 375aTdfwv80> | yw7IPDpH3XI |
+| Asmongold TV | 5X7r979752o | yw7IPDpH3XI |
 
 ---
 
@@ -82,12 +81,9 @@ posted two videos on the same case, the earlier upload is sampled.
 | Category | Description |
 | --- | --- |
 | 0 = none | The comment is 0 on boundary policing |
-| 1 = fake member | Someone presented as part of the group, called not a real member, including the commentator called fake or a sellout |
-| 2 = outsider | Someone treated as not part of the group and told they do not belong, including newcomers named by their newness |
-| 3 = rival community | Another commentator's audience, named by who they follow |
-| 4 = political group | A party, ideology or political side |
-| 5 = gender group | Men or women addressed as a group |
-| 6 = other target | A target that fits none of the above |
+| 1 = political group | A party, ideology or political side, or people defined by holding a political view |
+| 2 = gender group | Men or women addressed as a group |
+| 3 = other target | Any other target: a person called a fake member or told they do not belong, another commentator's audience, or any other labeled group |
 
 ### Variable 3: Channel
 
@@ -134,37 +130,45 @@ posted two videos on the same case, the earlier upload is sampled.
 
 ## 3. Decision rules
 
-<Keep the rules that matched cases met in the immersion reading, add rules for cases they
-did not cover, then delete this line.>
+Rules 1 to 9 come from cases met in the immersion reading (four videos outside the sample,
+120 comments). Rules 10 to 16 set procedure.
 
-1. **Precedence.** A group defined by following a person is 3 (rival community), even when
-   that audience also has a political side or a gender. Rule 1 beats 4 and 5, because the
-   study compares commentator audiences and this keeps attacks on another audience visible.
-2. **Whole comment.** If any clause meets a boundary-policing condition, code 1, even if the
-   rest of the comment is neutral or friendly.
-3. **Two targets.** Code the target that takes up more of the comment's words; if they are
-   equal, code the first one named.
-4. **Sarcasm.** Code the literal words unless the comment marks the reverse in writing (such
-   as "/s"). A laughing emoji is not a reverse marker.
-5. **Case facts.** A comment about the facts of a case (guilt, innocence, sentencing, the
-   evidence) is 0 unless it also makes a membership claim, however harsh it is.
-6. **Individuals in a case.** An attack on one juror, lawyer, witness or person in the case
-   is 0 unless it extends to a group.
-7. **One commenter versus a side.** Telling one commenter to go back to their side is 2 when
-   the comment addresses that person, and 4 when it moves on to attack the whole side.
-8. **Inclusion.** Welcoming newcomers, or using an in-group label only to cheer the group on,
-   is 0. The variable records exclusion, not inclusion.
-9. **Policing about policing.** Criticizing other people's gatekeeping, or quoting someone's
-   policing in order to criticize it, is 0.
-10. **Bare labels.** A comment that is only a group label, with no trait and no instruction to
-    leave, is 0.
-11. **Language.** A comment written mostly in another language is excluded; one with a few
-    non-English words is coded on its English.
-12. **Collection record.** If a comment is edited or deleted after collection, the collected
-    text stands.
-13. **Names.** Names of the accused, the accuser, the Clancy children, jurors and commenters
+1. **Label required.** Boundary policing part (c) needs a named group. A comment that points
+   only at "they," "them" or "the ones" with no label is 0.
+2. **Head noun.** A compound label is coded by the noun that names who the people are:
+   "TikTok white women" is 2 (gender group); "woke people" is 1 (political group).
+3. **Groups defined by a view.** "The people making these arguments" counts as a label. It is
+   1 when the view is a political position and 3 otherwise.
+4. **Groups defined by the act being criticized.** "Women who are spreading lies" or "women
+   defending her" names a subgroup by the very behavior the comment objects to, not a trait
+   of a wider group, so it is 0.
+5. **Mock quotes.** A made-up quote credited to a group ("'I don't want to hear it!' - the
+   modern left") attributes a trait to that group and is 1.
+6. **Double standards.** A comment saying men and women are treated differently is 0 unless
+   it pins a trait on one of the groups.
+7. **People in a case.** Jurors, lawyers, witnesses, the accused and the accuser are people in
+   the case, not a social group. Calling them names is 0, even when several are named
+   together ("11 lunatics" for a jury).
+8. **Self-placement.** A commenter who names their own group while disagreeing with it ("I'm
+   on the left and she belongs in jail") is 0.
+9. **Policing about policing.** Criticizing other people's policing ("people saying women
+   don't deserve rights") is 0.
+10. **Whole comment.** If any clause meets a boundary-policing condition, code 1, even if the
+    rest of the comment is neutral or friendly.
+11. **Two targets.** Code the target that takes up more of the comment's words; if they are
+    equal, code the first one named.
+12. **Sarcasm.** Code the literal words unless the comment marks the reverse in writing (such
+    as "/s"). A laughing emoji is not a reverse marker.
+13. **Case facts.** A comment about the facts of a case (guilt, innocence, sentencing, the
+    evidence) is 0 unless it also makes a membership claim, however harsh it is.
+14. **Inclusion.** Welcoming newcomers, or using an in-group label only to cheer the group on
+    ("all us wives with kids"), is 0.
+15. **Language and records.** A comment written mostly in another language is excluded. If a
+    comment is edited or deleted after collection, the collected text stands.
+16. **Names.** Names of the accused, the accuser, the Clancy children, jurors and commenters
     are never recorded. At collection they are replaced with [accused], [accuser], [child],
-    [juror] or [commenter].
+    [juror] or [commenter]. Top comments in the immersion reading named the Cornell accuser,
+    so this rule is applied every time.
 
 ---
 
@@ -175,31 +179,35 @@ names removed.
 
 | Case | Variable | Code | Why |
 | --- | --- | --- | --- |
-| <paraphrased comment> | Boundary policing | 0 | <rule or definition> |
-| <paraphrased comment> | Boundary policing | 0 | |
-| <paraphrased comment> | Boundary policing | 1 | |
-| <paraphrased comment> | Boundary policing | 1 | |
-| <paraphrased comment> | Policing target | 1 = fake member | |
-| <paraphrased comment> | Policing target | 1 = fake member | |
-| <paraphrased comment> | Policing target | 2 = outsider | |
-| <paraphrased comment> | Policing target | 2 = outsider | |
-| <paraphrased comment> | Policing target | 3 = rival community | |
-| <paraphrased comment> | Policing target | 3 = rival community | |
-| <paraphrased comment> | Policing target | 4 = political group | |
-| <paraphrased comment> | Policing target | 4 = political group | |
-| <paraphrased comment> | Policing target | 5 = gender group | |
-| <paraphrased comment> | Policing target | 5 = gender group | |
-| <paraphrased comment> | Policing target | 6 = other target | |
+| Praise for the streamer for changing his mind after new facts came out | Boundary policing | 0 | No group and no membership claim |
+| "I'm on the left, and she belongs in jail; this has nothing to do with feminism" | Boundary policing | 0 | Self-placement while disagreeing (rule 8) |
+| Points out that five men killed their families during the same trial | Boundary policing | 0 | Double standard with no trait pinned on a group (rule 6) |
+| Says jurors were "1 chad versus 11 lunatics" | Boundary policing | 0 | People in the case (rule 7) |
+| Women are fumbling a whole generation; the hills they die on are insane | Boundary policing | 1 | Label plus a negative trait for the whole group |
+| The Right wants to turn this into a gender war, so don't fall for it | Boundary policing | 1 | Label plus a negative trait for the whole group |
+| "Woke 1.0 was suicidal empathy; woke 2.0 is homicidal empathy" | Policing target | 1 = political group | Political label (rule 2) |
+| Mock exchange ending "- the modern left" | Policing target | 1 = political group | Mock quote credited to a group (rule 5) |
+| Women preach supporting all women, then tear each other down | Policing target | 2 = gender group | Trait pinned on women as a whole |
+| This is TikTok white women drama, and the left got dragged in | Policing target | 2 = gender group | Head noun is "women" (rule 2) |
+| Tells the streamer to skip his take and go after "the grifters" | Policing target | 3 = other target | Labeled group that is neither political nor gender |
+| Says the case drew a circle and every lunatic jumped in | Policing target | 3 = other target | Labeled group defined by defending her |
 
-Channel, case and like count are recorded, not judged, so they carry no text examples. A
-category with no example after the immersion reading is merged into 6 = other target and
-the change is logged below.
+Channel, case and like count are recorded, not judged, so they carry no text examples.
 
 ---
 
 ## 5. Special cases
 
-Filled in after the pilot.
+- **Very long comments.** A few top comments run several hundred words (one in the
+  immersion reading was a full case analysis). They are coded like any other comment, and
+  the pilot times them separately so they do not distort the sizing table.
+- **Creator comments.** A pinned comment from the channel (for example, an audio-issue note)
+  is excluded and replaced by the next comment in the list.
+- **Rare policing.** About 1 in 8 immersion comments policed a boundary, and most of those
+  came from one channel. The pilot draws comments from all four channels so it contains
+  enough policing to test the rules.
+
+Updated again after the pilot.
 
 ---
 
@@ -245,7 +253,8 @@ bias of mine would show up as one channel's rate drifting away from the others.
 | --- | --- | --- |
 | draft 1 | 2026-09-04 | Blank course template |
 | 0.1 | 2026-11-06 | Built from Definitions Practice. Community type reduced to political and aesthetic; target split into rival community and political or social group; platform added. Design had narrowed to three political streamers. |
-| 0.2 | 2026-11-09 | Community type and platform replaced by channel and case; gender group added as a target; rules added for case facts, individuals in a case, and name redaction. Design moved to YouTube comments under four commentators' videos on the Cornell 7 and Lindsay Clancy cases, so the audiences can be compared on the same prompts. |
+| 0.2 | 2026-11-08 | Community type and platform replaced by channel and case; gender group added as a target; rules added for case facts, individuals in a case, and name redaction. Design moved to YouTube comments under four commentators' videos on the Cornell 7 and Lindsay Clancy cases, so the audiences can be compared on the same prompts. |
+| 0.3 | 2026-11-09 | After reading 120 top comments on four videos outside the sample: policing target cut to political group, gender group and other target, because no top comment called someone a fake member, told someone to leave, or attacked another commentator's audience; nine decision rules written from cases met; examples added. |
 
 ---
 

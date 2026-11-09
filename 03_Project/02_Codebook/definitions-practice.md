@@ -41,17 +41,19 @@ Otherwise mark 0.
 3. Welcoming newcomers, or using an in-group label only to cheer the group on, is 0.
 4. Criticizing other people's gatekeeping, or quoting someone's policing in order to
    criticize it, is 0.
-5. Sarcasm is coded by its literal words unless the comment marks the reverse in writing
-   (such as "/s"). A laughing emoji is not a reverse marker.
+5. A comment that points only at "they" or "them" with no named group is 0.
+6. Jurors, lawyers, witnesses, the accused and the accuser are people in the case, not a
+   social group; calling them names is 0, even when several are named together.
 
 ## Variable 2: Policing target
 
 **Conceptual definition.** Who a boundary-policing comment is shutting out.
 
 **Operational definition.** Code only comments marked 1 on boundary policing; mark every
-other comment 0. Find the person or group the exclusion is aimed at and mark the one
-matching value below. If the comment aims at two targets, mark the one that takes up more
-of the comment's words; if they are equal, mark the first one named.
+other comment 0. Find the label the exclusion is aimed at and mark the matching value
+below, using the noun that names who the people are. If the comment aims at two targets,
+mark the one that takes up more of the comment's words; if they are equal, mark the first
+one named.
 
 **Level of measurement.** Nominal.
 
@@ -60,21 +62,18 @@ of the comment's words; if they are equal, mark the first one named.
 | Value | Meaning |
 | --- | --- |
 | 0 | None (the comment is 0 on boundary policing) |
-| 1 | Fake member: someone presented as part of the group, called not a real member |
-| 2 | Outsider: someone treated as not part of the group and told they do not belong |
-| 3 | Rival community: another commentator's audience, named by who they follow |
-| 4 | Political group: a party, ideology or political side |
-| 5 | Gender group: men or women addressed as a group |
-| 6 | Other target |
+| 1 | Political group: a party, ideology or political side, or people defined by holding a political view |
+| 2 | Gender group: men or women addressed as a group |
+| 3 | Other target: a person called a fake member or told they do not belong, another commentator's audience, or any other labeled group |
 
 **Edge-case decision rules.**
 
-1. Calling the commentator fake, a sellout or no longer a real member is 1.
-2. Newcomers named by their newness (tourists, people who just found this channel) are 2.
-3. A group defined by following a person is 3, even when that audience also has a
-   political side or a gender. This rule takes precedence over 4 and 5.
-4. Telling one commenter to go back to their side is 2 when the comment addresses that
-   person, and 4 when it moves on to attack the whole side.
+1. A compound label is coded by the noun that names who the people are: "TikTok white
+   women" is 2; "woke people" is 1.
+2. A made-up quote credited to a group ("'I don't want to hear it!' - the modern left") is
+   coded for that group, here 1.
+3. "The people making these arguments" is coded 1 when the arguments are a political
+   position and 3 otherwise.
 
 ## Variable 3: Channel
 

@@ -56,6 +56,13 @@ accused, the accuser, the Clancy children, jurors and commenters are replaced wi
 [accused], [accuser], [child], [juror] or [commenter]. Raw collected comments stay out of
 the public repository.
 
+### Pilot design
+
+The pilot codes 20 comments, 5 from each channel, drawn from the sampled videos. Reading
+outside the sample found policing in about 1 in 8 comments, concentrated in one channel, so
+drawing evenly across channels gives the pilot enough policing to test the rules. Pass 2
+recodes the same 20 at least 48 hours later with pass 1 hidden.
+
 ### Limits of this sample
 
 - Top comments describe the most-endorsed comments, not every comment. YouTube's ranking
