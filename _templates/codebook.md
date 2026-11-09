@@ -1,13 +1,5 @@
 # Codebook: <your study's short title>
 
-> Copy this file into `03_Project/02_Codebook/`, rename it `codebook.md`, and fill it in.
-> Delete this block before you commit.
->
-> This template follows the five-part structure in **Chapter 8** of *From Vibes to
-> Variables*. Your codebook is the instrument, not paperwork you write afterward. Think
-> of it as source code: two coders running it on the same input should produce the same
-> output.
-
 **Author:** <name>
 **Version:** draft 1
 **Date:** <YYYY-MM-DD>

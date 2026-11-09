@@ -33,8 +33,3 @@ Two steps, and you need both.
 
 - **MC 451:** Friday, 11:59 PM.
 - **MC 501:** Monday, 11:59 PM. You are welcome to submit any week early.
-
-## One more thing
-
-If AI shaped any work you submit that week, note in the entry what you used it for and
-how you checked its output. This is required by the syllabus in both courses.

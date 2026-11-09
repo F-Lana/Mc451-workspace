@@ -1,5 +1,18 @@
 # V2V Course Workspace
 
+Funmi Osibogun, MC 451, Fall 2026.
+
+## My project
+
+Boundary policing in YouTube comments under four political commentators' videos on the
+Cornell 7 and Lindsay Clancy cases.
+
+- [Prospectus](03_Project/01_Prospectus/prospectus.md)
+- [Codebook](03_Project/02_Codebook/Codebook.md) and
+  [qualitative memo](03_Project/02_Codebook/qualitative-memo.md)
+- [Sampling list](03_Project/03_Data/sampling-list.csv)
+- [Journal entries](01_Journal/)
+
 ## What is in here
 
 ```
