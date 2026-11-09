@@ -53,7 +53,7 @@ than about the story itself.
 
 | Assignment | Due | Deliverable |
 | --- | --- | --- |
-| Codebook and Qualitative Memo | Oct 30 (late) | Codebook v1.0 and memo from immersion reading |
+| Codebook and Qualitative Memo | Oct 30 | Codebook v1.0 and memo from immersion reading |
 | Sampling Plan and Pilot | Nov 6 | Sample fixed, 20 to 30 comments coded and recoded |
 | Data Wrangling in R | Nov 13 | Course lab |
 | Describing Data in R | Nov 20 | All 240 comments coded; rates by channel |

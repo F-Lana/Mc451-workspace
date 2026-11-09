@@ -4,14 +4,32 @@ Funmi Osibogun, MC 451, Fall 2026.
 
 ## My project
 
-Boundary policing in YouTube comments under four political commentators' videos on the
-Cornell 7 and Lindsay Clancy cases.
+Boundary policing in YouTube comments under four political commentators' videos (Aba N
+Preach, Destiny, Hasan Piker, Asmongold) on the Cornell 7 and Lindsay Clancy cases.
 
-- [Prospectus](03_Project/01_Prospectus/prospectus.md)
-- [Codebook](03_Project/02_Codebook/Codebook.md) and
-  [qualitative memo](03_Project/02_Codebook/qualitative-memo.md)
-- [Sampling list](03_Project/03_Data/sampling-list.csv)
-- [Journal entries](01_Journal/)
+## Assignments
+
+| Due | Assignment | Points | File |
+| --- | --- | --- | --- |
+| Oct 2 | Topic Selection and Research Questions | 25 | [topic-selection.md](03_Project/01_Prospectus/topic-selection.md) |
+| Oct 9 | Project Prospectus | 25 | [prospectus.md](03_Project/01_Prospectus/prospectus.md) |
+| Oct 16 | Definitions Practice | 25 | [definitions-practice.md](03_Project/02_Codebook/definitions-practice.md) |
+| Oct 30 | Codebook and Qualitative Memo | 50 | [Codebook.md](03_Project/02_Codebook/Codebook.md), [qualitative-memo.md](03_Project/02_Codebook/qualitative-memo.md) |
+| Nov 6 | Sampling Plan and Pilot | 75 | [sampling-plan-and-pilot.md](03_Project/04_Drafts/sampling-plan-and-pilot.md), [coding-sheet.csv](data/coding-sheet.csv) |
+| Nov 13 | Data Wrangling in R | 50 | `11-wrangling-data.qmd` (course worksheet, goes beside this README) |
+| Nov 20 | Describing Data in R | 75 | `12-describing-data-mc451.qmd` (course worksheet) |
+| Dec 4 | Inferencing Data in R | 100 | `13-inferencing-data-mc451.qmd` (course worksheet) |
+| Dec 4 | Full coded dataset and recode subsample pushed | | `data/` |
+| Dec 18 | White Paper | 250 | `03_Project/04_Drafts/` |
+| Fridays | Weekly reading journal | 140 | [01_Journal](01_Journal/) |
+
+Every assignment is submitted in Blackboard; this repository is the working record.
+
+### Supporting files
+
+- [Sampling list](03_Project/03_Data/sampling-list.csv): the eight sampled videos and the
+  immersion videos
+- [Coding sheet](data/coding-sheet.csv): one row per comment, one column per variable
 
 ## What is in here
 
@@ -22,10 +40,11 @@ Cornell 7 and Lindsay Clancy cases.
 03_Project/         Your research project, in the order you build it:
   01_Prospectus/      Research design (Chapter 6)
   02_Codebook/        Data dictionary (Chapter 8)
-  03_Data/            Sampled data and analysis (Chapters 10 to 12)
+  03_Data/            Sampling list and analysis notes (Chapters 10 to 12)
   04_Drafts/          Drafts and the final White Paper (Chapters 13 to 14)
 04_Resources/       PDFs, images, attachments.
 _templates/         Reusable starting points for journals and codebooks.
+data/               Coding sheet and coded data used by the R worksheets.
 .vscode/            Shared extensions and settings.
 ```
 
