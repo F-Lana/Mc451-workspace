@@ -20,13 +20,13 @@ into "other target."
 
 The hard cases became decision rules: comments that point at "they" with no label, mock
 quotes credited to a group, a self-described leftist disagreeing with the left, and a jury
-called "11 lunatics," who are people in the case rather than a social group. Top comments
+called "11 lunatics," people in the case, not a social group. Top comments
 named the Cornell accuser, confirming the redaction rule. Deeper in each list
 I also found bot comments, so bots are now excluded and logged.
 
 The reading changed my expectations more than my questions: RQ1 may show a large channel
 gap, and RQ2 may be mostly gender. Because policing is rare, my pilot draws from all four
-channels so it holds enough policing to test the rules.
+channels to catch enough policing to test the rules.
 
 ## Field notes
 
