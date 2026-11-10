@@ -29,7 +29,7 @@ on one day, and the collection date is logged beside each comment.
 
 > One English-language top-level comment under one sampled YouTube video, as listed under
 > Top comments on the collection day. Replies to comments, comments posted by the channel,
-> and comments made only of emoji, links or timestamps are excluded. Posts on X and TikTok
+> bot or spam comments, and comments made only of emoji, links or timestamps are excluded. Posts on X and TikTok
 > are not coded; they appear only as background in the qualitative memo.
 
 Each comment is coded on its own text, independently of the comments around it. The one
@@ -201,6 +201,9 @@ Channel, case and like count are recorded, not judged, so they carry no text exa
 - **Very long comments.** A few top comments run several hundred words (one in the
   immersion reading was a full case analysis). They are coded like any other comment, and
   the pilot times them separately so they do not distort the sizing table.
+- **Bot and spam comments.** Comments that promote a link, repeat the same text as another
+  account, or advertise a product or scam are excluded and replaced by the next comment in
+  the list. The number excluded per video is logged in the sampling list.
 - **Creator comments.** A pinned comment from the channel (for example, an audio-issue note)
   is excluded and replaced by the next comment in the list.
 - **Rare policing.** About 1 in 8 immersion comments policed a boundary, and most of those

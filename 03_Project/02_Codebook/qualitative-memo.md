@@ -3,14 +3,14 @@
 **Author:** Funmi Osibogun
 **Date:** 2026-11-09
 
-On November 9 I read the 30 top comments under four videos outside my sample, 120 in all:
-two Asmongold TV videos (one on each case), one destinyhqclips video on the Clancy trial,
-and one HasanAbi Archive video on the Clancy trial.
+Over two to three hours I read about 100 top comments under each of four videos outside my
+sample: two Asmongold TV videos (one per case), one destinyhqclips video and one HasanAbi
+Archive video on the Clancy trial. I logged patterns from the first 30 of each, 120 in all,
+matching the 30 per video I will code.
 
-Three patterns stood out. First, policing was rare and concentrated. About 15 of the 120
-comments drew a line around a group, and 9 of those came from a single Asmongold video. The
-Destiny clip had none; its top comments argued over trial evidence and complained about the
-audio. Second, the lines were drawn against whole groups, not individual people. Most
+Three patterns stood out. First, policing was rare and concentrated: about 15 of the 120
+drew a group line, 9 of them under a single Asmongold video. The Destiny clip had none; its top comments argued over trial evidence and complained about the
+audio. Second, the lines targeted whole groups, not individuals. Most
 policing named women as a group and pinned a trait on them, which is where the gender
 target came from. A smaller set named "the left," "woke" or "the Right," which is where the
 political target came from. Third, no top comment called anyone a fake fan, told another
@@ -20,13 +20,13 @@ into "other target."
 
 The hard cases became decision rules: comments that point at "they" with no label, mock
 quotes credited to a group, a self-described leftist disagreeing with the left, and a jury
-called "11 lunatics," who are people in the case rather than a social group. Several top
-comments named the Cornell accuser, which confirmed the redaction rule.
+called "11 lunatics," who are people in the case rather than a social group. Top comments
+named the Cornell accuser, confirming the redaction rule. Deeper in each list
+I also found bot comments, so bots are now excluded and logged.
 
-The reading changed my expectations more than my questions. RQ1 now looks likely to show a
-large gap between channels, and the answer to RQ2 may be mostly gender. Because policing is
-rare, my pilot will draw comments from all four channels so it holds enough policing to
-test the rules.
+The reading changed my expectations more than my questions: RQ1 may show a large channel
+gap, and RQ2 may be mostly gender. Because policing is rare, my pilot draws from all four
+channels so it holds enough policing to test the rules.
 
 ## Field notes
 
