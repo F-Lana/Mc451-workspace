@@ -38,30 +38,33 @@ from one video being more inflammatory than another.
 
 ### Sizing the corpus
 
-| Item type | Seconds per item | Items | Coding time |
+| Comment length | Seconds each | Comments in sample | Coding time |
 | --- | --- | --- | --- |
-| Short comment (under about 25 words) | 45 | 240 | 3.0 hours |
-| Long comment (about 25 to 60 words) | 75 | 240 | 5.0 hours |
+| Under 25 words | 45 | 148 | 111 minutes |
+| 25 to 50 words | 75 | 48 | 60 minutes |
+| Over 50 words | 120 | 44 | 88 minutes |
+| Total | | 240 | 259 minutes (4.3 hours) |
 
-The plan is 240 comments: 8 videos at 30 comments each, 60 per channel. That fits the two to
-four hour budget if most comments are short. If the pilot shows YouTube comments running
-long, I will cut to 20 comments per video (160 in all, about 3.3 hours), which keeps 40
-comments per channel.
+The estimate runs slightly over the four-hour budget because about a fifth of the comments
+are long. If the pilot's average time per comment confirms this, I will cut to the first 25
+comments per video (200 in all, 50 per channel), which keeps every channel equal.
 
 ### Collection
 
-Comments are collected on one day for all eight videos, with the date logged beside every
-comment, because Top comment rankings change over time. At collection, names of the
-accused, the accuser, the Clancy children, jurors and commenters are replaced with
-[accused], [accuser], [child], [juror] or [commenter]. Raw collected comments stay out of
-the public repository.
+All 240 comments were collected on November 10, 2026, in one session, with the collection
+date and each comment's Top-comment rank and like count logged. No channel comments or bot
+comments appeared in any video's first 30; deeper in the lists, the immersion reading found
+about 23 bots. Names of the accused, the accuser, the Clancy children and commenters were
+replaced with [accused], [accuser], [child] and [commenter] at collection. The raw comments
+are kept out of the public repository.
 
 ### Pilot design
 
-The pilot codes 20 comments, 5 from each channel, drawn from the sampled videos. Reading
-outside the sample found policing in about 1 in 8 comments, concentrated in one channel, so
-drawing evenly across channels gives the pilot enough policing to test the rules. Pass 2
-recodes the same 20 at least 48 hours later with pass 1 hidden.
+The pilot codes 20 comments, 5 from each channel, drawn at random from the full sample
+(random seed 451). Reading outside the sample found policing in about 1 in 8 comments,
+concentrated in one channel, so drawing evenly across channels gives the pilot the best
+chance of containing policing. Pass 1 shows only each comment's ID and text, shuffled, with
+channel and case hidden. Pass 2 recodes the same 20 in a new order at least 48 hours later.
 
 ### Limits of this sample
 
@@ -101,4 +104,5 @@ Note how many policing comments the pilot contained.>
 <Each disagreement between pass 1 and pass 2, the rule that allowed both readings, and the
 rewrite now in the codebook's revision log.>
 
-The coded pilot items are in [coding-sheet.csv](../../data/coding-sheet.csv).
+The coded pilot items are in the pilot coding workbook, kept with the raw data outside the
+public repository.
