@@ -29,6 +29,5 @@ far more skewed than message length: one comment in my reading had 6,500 likes, 
 under the same video had fewer than 10. A mean like count would describe almost no real
 comment, so I will report the median alongside it, and say so in the caption.
 
-The chapter's line about hand-saved figures going stale also applies to me, since my sample
-may shrink to 25 per video after the pilot. Building figures with ggsave() means they update
-with the data.
+Building figures with ggsave() matters too, since my sample may shrink to 25 per video after
+the pilot and hand-saved figures would go stale.
