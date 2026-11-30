@@ -9,21 +9,23 @@ Preach, Destiny, Hasan Piker, Asmongold) on the Cornell 7 and Lindsay Clancy cas
 
 ## Assignments
 
-| Due | Assignment | Points | File |
+| Due | Assignment | Points | Files |
 | --- | --- | --- | --- |
 | Oct 2 | Topic Selection and Research Questions | 25 | [topic-selection.md](03_Project/01_Prospectus/topic-selection.md) |
 | Oct 9 | Project Prospectus | 25 | [prospectus.md](03_Project/01_Prospectus/prospectus.md) |
 | Oct 16 | Definitions Practice | 25 | [definitions-practice.md](03_Project/02_Codebook/definitions-practice.md) |
 | Oct 30 | Codebook and Qualitative Memo | 50 | [Codebook.md](03_Project/02_Codebook/Codebook.md), [qualitative-memo.md](03_Project/02_Codebook/qualitative-memo.md) |
-| Nov 6 | Sampling Plan and Pilot | 75 | [sampling-plan-and-pilot.md](03_Project/04_Drafts/sampling-plan-and-pilot.md), [coding-sheet.csv](data/coding-sheet.csv) |
-| Nov 13 | Data Wrangling in R | 50 | `11-wrangling-data.qmd` (course worksheet, goes beside this README) |
-| Nov 20 | Describing Data in R | 75 | `12-describing-data-mc451.qmd` (course worksheet) |
-| Dec 4 | Inferencing Data in R | 100 | `13-inferencing-data-mc451.qmd` (course worksheet) |
-| Dec 4 | Full coded dataset and recode subsample pushed | | `data/` |
-| Dec 18 | White Paper | 250 | `03_Project/04_Drafts/` |
-| Fridays | Weekly reading journal | 140 | [01_Journal](01_Journal/) |
+| Nov 6 | Sampling Plan and Pilot | 75 | [sampling-plan-and-pilot.md](03_Project/04_Drafts/sampling-plan-and-pilot.md), pilot coding workbook |
+| Nov 13 | Data Wrangling in R | 50 | `11-wrangling-data.qmd` and its rendered HTML, `data/coding-form.csv` (30 rows), `data/twitch_analysis.RDS` |
+| Nov 20 | Describing Data in R | 75 | `12-describing-data-mc451.qmd` and its rendered HTML |
+| Dec 4 | Inferencing Data in R | 100 | `13-inferencing-data-mc451.qmd` and its rendered HTML |
+| Dec 4 | Full coded dataset pushed to GitHub | | `data/` |
+| Dec 18 | White Paper | 250 | Paper PDF plus the live GitHub Pages URL |
+| Fridays | Weekly reading journal (weeks 1 to 13 and 15; no week 14) | 140 | [01_Journal](01_Journal/) |
 
-Every assignment is submitted in Blackboard; this repository is the working record.
+The R worksheets are downloaded from the course site and saved beside this README. Every
+assignment is submitted in Blackboard as described on the assignments page; this repository
+is the working record.
 
 ### Supporting files
 
