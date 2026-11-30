@@ -15,8 +15,8 @@ channels (Aba N Preach, Destiny through the destinyhqclips channel, Hasan Piker,
 Asmongold TV) that discuss two widely followed 2026 cases, the Cornell 7 sexual assault
 allegations and the Lindsay Clancy murder trial. The cases are a shared prompt that every
 audience reacts to; the study codes what the communities say, not the facts of the cases.
-The videos were posted between September 2 and October 6, 2026. All comments are collected
-on one day, and the collection date is logged beside each comment.
+The videos were posted between September 2 and October 6, 2026. All 240 comments were
+collected on November 10, 2026, and the collection date is logged beside each comment.
 
 - **RQ1:** How often do comments under these four channels' videos on the two cases police
   group boundaries, and does that rate differ across the channels' audiences?
@@ -228,8 +228,9 @@ of by feel. And I code from a sheet that shows only each comment's ID and text, 
 order, with channel and case hidden, so knowing whose audience a comment came from cannot
 sway the code.
 
-**Stability check.** For the pilot, I code 20 to 30 comments, recode a quarter of them at
-least 48 hours later with my first codes hidden, and report Cohen's kappa. Alongside kappa
+**Stability check.** For the pilot, I code 20 comments (5 per channel, drawn at random),
+recode all 20 in a new order at least 48 hours later with my first codes hidden, and report
+Cohen's kappa. Alongside kappa
 I report percent agreement, because boundary policing is likely rare, and a rare code can
 pull kappa down even when almost every call matches (Lombard et al., 2002).
 
@@ -258,6 +259,7 @@ bias of mine would show up as one channel's rate drifting away from the others.
 | 0.1 | 2026-11-06 | Built from Definitions Practice. Community type reduced to political and aesthetic; target split into rival community and political or social group; platform added. Design had narrowed to three political streamers. |
 | 0.2 | 2026-11-08 | Community type and platform replaced by channel and case; gender group added as a target; rules added for case facts, individuals in a case, and name redaction. Design moved to YouTube comments under four commentators' videos on the Cornell 7 and Lindsay Clancy cases, so the audiences can be compared on the same prompts. |
 | 0.3 | 2026-11-09 | After reading 120 top comments on four videos outside the sample: policing target cut to political group, gender group and other target, because no top comment called someone a fake member, told someone to leave, or attacked another commentator's audience; nine decision rules written from cases met; examples added. |
+| 0.3 | 2026-11-10 | Bot and spam comments added to the exclusions, after about 23 turned up deeper in the immersion videos' comment lists. |
 
 ---
 
