@@ -87,7 +87,7 @@ counts and percentages.
 Applied in this order, on December 1, 2026:
 
 1. Videos: only the eight videos in the sampling list, uploaded between September 2 and
-   October 6, 2026.
+   October 5, 2026.
 2. Order: each video's comments sorted by Top comments, as displayed on the collection day.
 3. Level: top-level comments only; replies are not opened.
 4. Channel: comments posted by the video's own channel are removed.

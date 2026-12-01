@@ -96,7 +96,7 @@ and mark the commentator whose channel uploaded it.
 **Edge-case decision rules.**
 
 1. A clip channel counts as a commentator's channel only when the sampling list names it;
-   destinyhqclips is coded 2.
+   destinyhqclips and Tiny Clipper are coded 2.
 2. A video featuring two of the four commentators together is not sampled.
 
 ## Variable 4: Case

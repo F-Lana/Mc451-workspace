@@ -98,7 +98,7 @@ posted two videos on the same case, the earlier upload is sampled.
 | Category | Description |
 | --- | --- |
 | 1 = Aba N Preach | |
-| 2 = Destiny | Includes the destinyhqclips clip channel, named in the sampling list |
+| 2 = Destiny | Includes the destinyhqclips and Tiny Clipper clip channels, named in the sampling list |
 | 3 = Hasan Piker | |
 | 4 = Asmongold | |
 
