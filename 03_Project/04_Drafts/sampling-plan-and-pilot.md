@@ -11,7 +11,7 @@ The submitted version is the Google Doc; this file mirrors it.
 
 My claim covers English-language top-level comments posted on YouTube under Aba N Preach,
 Destiny, Hasan Piker and Asmongold videos about the Cornell 7 sexual assault allegations or
-the Lindsay Clancy murder trial, from each video's upload through November 10, 2026. Its
+the Lindsay Clancy murder trial, from each video's upload through December 1, 2026. Its
 edges: YouTube only, not X or TikTok; videos on each commentator's main channel or the clip
 channel that posts their streams; top-level comments, not replies; any commenter; and a
 comment about anything, not only the case.
@@ -19,13 +19,14 @@ comment about anything, not only the case.
 ### Sampling frame
 
 I draw from the Top comments lists of eight videos, two per channel, as YouTube displayed
-them on November 10, 2026; the videos are listed in the table under Sampling method. The
+them on December 1, 2026; the videos are listed in the table under Sampling method. The
 frame differs from the population in four ways. It holds one or two videos per channel, not
 every video each commentator made on the cases. YouTube's ranking decides which comments sit
 near the top, so the frame favors comments the audience liked and leaves out most
 low-ranked ones, which is where the immersion reading found bots. Destiny's videos come from
-his clip channel, whose commenters may differ from his main channel's. And it is a one-day
-snapshot, so comments deleted before November 10 or posted after it are missing.
+two clip channels, destinyhqclips and Tiny Clipper, whose commenters may differ from his main channel's;
+his original Cornell 7 clip was made private before collection and was replaced by the Tiny Clipper upload. And it is a one-day
+snapshot, so comments deleted before December 1 or posted after it are missing.
 
 ### Unit of analysis
 
@@ -51,7 +52,7 @@ more inflammatory than another.
 | Channel | Cornell 7 video | Lindsay Clancy video | Comments |
 | --- | --- | --- | --- |
 | Aba N Preach | none posted | dwKOTBzHhD0 and UX561sqJcMQ | 60 |
-| Destiny (destinyhqclips) | ak_6dRG82wM | P7FSGdoiSLw | 60 |
+| Destiny (clip channels) | u15-tfcjDqM (Tiny Clipper) | P7FSGdoiSLw | 60 |
 | Hasan Piker | mS9XuD8FI-Y | OElMt8EW-Q4 | 60 |
 | Asmongold TV | 5X7r979752o | yw7IPDpH3XI | 60 |
 
@@ -59,10 +60,10 @@ more inflammatory than another.
 
 | Comment length | Seconds each | Comments in sample | Coding time |
 | --- | --- | --- | --- |
-| Under 25 words | 45 | 148 | 111 minutes |
-| 25 to 50 words | 75 | 48 | 60 minutes |
-| Over 50 words | 120 | 44 | 88 minutes |
-| Total | | 240 | 259 minutes (4.3 hours) |
+| Under 25 words | 45 | 145 | 109 minutes |
+| 25 to 50 words | 75 | 50 | 63 minutes |
+| Over 50 words | 120 | 45 | 90 minutes |
+| Total | | 240 | 262 minutes (4.4 hours) |
 
 I timed the pilot: 20 comments in [minutes] minutes, [seconds] seconds per comment with two
 coded variables. The full pass is 240 comments times [seconds] seconds, [total] seconds, or
@@ -83,7 +84,7 @@ counts and percentages.
 
 ### Date range and filters
 
-Applied in this order, on November 10, 2026:
+Applied in this order, on December 1, 2026:
 
 1. Videos: only the eight videos in the sampling list, uploaded between September 2 and
    October 6, 2026.

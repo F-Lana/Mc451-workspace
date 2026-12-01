@@ -33,7 +33,7 @@ differently when they react to the same event.
 ## Method overview
 
 The unit of analysis is one English-language top-level YouTube comment. I take eight
-videos from four channels (Aba N Preach, Destiny through the destinyhqclips channel, Hasan
+videos from four channels (Aba N Preach, Destiny through two clip channels, Hasan
 Piker, and Asmongold TV), one per case per channel where one exists, and the top 30
 comments under each: 240 comments, 60 per channel. Aba N Preach posted no Cornell 7 video,
 so its 60 come from two Clancy videos. Holding the two cases constant means differences
