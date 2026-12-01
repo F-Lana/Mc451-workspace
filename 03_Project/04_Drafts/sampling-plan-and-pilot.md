@@ -65,14 +65,15 @@ more inflammatory than another.
 | Over 50 words | 120 | 45 | 90 minutes |
 | Total | | 240 | 262 minutes (4.4 hours) |
 
-I timed the pilot: 20 comments in [minutes] minutes, [seconds] seconds per comment with two
-coded variables. The full pass is 240 comments times [seconds] seconds, [total] seconds, or
-[hours] hours. Building the codebook and running the pilot took about [hours] more, so
-coding totals about [hours] hours. The table above is my planning estimate by comment
-length, using the course sizing table's rows for short comments (45 seconds) and short
-posts (75 seconds), plus 120 seconds for comments over 50 words. If my timed rate puts the
-full pass over four hours, I will cut to the first 25 comments per video (200 in all, 50 per
-channel), which keeps every channel equal and stays well above the 50-unit floor.
+I timed the pilot: 20 comments in 16.8 minutes (1,006 seconds), 50 seconds per comment with
+two coded variables. The full pass is 240 comments times 50.3 seconds, 12,072 seconds, or
+3.4 hours. Building the codebook and running the pilot took about 19 hours more, so the work
+totals about 22 hours. The table above is my planning estimate by comment length, using the
+course sizing table's rows for short comments (45 seconds) and short posts (75 seconds),
+plus 120 seconds for comments over 50 words. My timed rate is faster than the planning
+estimate, so the full pass fits the four-hour budget and I keep 30 comments per video. Had
+it run over four hours, I would have cut to the first 25 comments per video (200 in all, 50
+per channel), which would keep every channel equal and stay well above the 50-unit floor.
 
 The sample size also has to serve the analysis. If about 1 in 8 comments polices a
 boundary, as in the immersion reading, each channel's 60 comments should hold about 7
@@ -129,29 +130,67 @@ at least 48 hours later, with pass 1 hidden.
 
 ### Items coded
 
-[The date you coded pass 1 and the codebook version you froze before it. Then one sentence
-on the data file.]
+I coded pass 1 on [pass 1 date], with codebook version 0.3 frozen beforehand. The 20
+comments came from all eight videos, 5 per channel, and I coded 6 of them as boundary
+policing. The data file, pilot-codes.csv, has one row per comment, with comment ID, video,
+channel, case, my codes from both passes, and seconds per comment.
 
 ### Stability check
 
 | Variable | Items | Percent agreement | Cohen's kappa |
 | --- | --- | --- | --- |
-| Boundary policing | 20 | | |
-| Policing target | 20 | | |
+| Boundary policing | 20 | 60% (12 of 20) | .05 |
+| Policing target | 20 | 35% (7 of 20) | .02 |
 
-[Pass 2 date and the gap in hours, how the first codes were hidden, and what the figures
-mean. The numbers come from pilot-stability.R or the workbook's Results sheet.]
+I coded pass 2 on [pass 2 date], [gap] hours after pass 1, on a sheet that showed the same
+20 comments in a new order with no pass 1 codes. The passes agreed on 12 of 20 policing
+codes and 7 of 20 target codes, and both kappas are near zero, far below the .70 I would
+accept. The codebook as written did not give me stable codes. Two things drove it. In both
+passes I entered a target for comments I had coded as not policing (12 of 14 in pass 1),
+which the definition forbids. And the policing line itself moved: 8 comments switched
+between 0 and 1, and only 2 of the 6 comments coded as policing in pass 1 stayed policing in
+pass 2. Kappa also rests on few policing comments, but the size of the gap is a codebook
+problem, not a sample-size one.
 
 ### Edge cases
 
-[Every comment that slowed you down or that your two passes split on: a paraphrase, the
-decision, and the rule it became.]
+1. Target on non-policing comments. A comment calling it nerve to stay open-minded about
+   three murdered children was coded policing 0 but target 3 in both passes, and 11 others
+   were handled the same way in pass 1. I had been recording who the comment was about.
+   Decision: target is 0 whenever policing is 0. This became Revision A.
+2. Double-standard comments. One comment contrasts a man who murders getting life without
+   parole with a woman who murders her children being called a victim. Pass 1 coded it
+   policing with a gender target; pass 2 coded it 0. Decision: 0, because it says the two
+   are treated differently and pins no trait on women as a group. This became Revision B.
+3. Gender words for people in the case. A comment saying the lawsuit shows the worst
+   atrocities committed by men was coded policing in pass 1 and 0 in pass 2. Decision: 0,
+   because "men" here means the accused, who are people in the case. This is also covered by
+   Revision B.
+4. Short rebuttals with no group. A comment saying regret is not rape, one saying this
+   should not be a debate, and two that quote the video and contradict it were coded 0 in
+   pass 1 and 1 in pass 2. Decision: 0. None names a group, so policing rules 1 and 5
+   already settle them.
+5. Outrage comparisons. A comment asking why more people are outraged by this case than by a
+   larger group of victims elsewhere was coded policing in pass 1 and 0 in pass 2. Decision:
+   0, since "people" is not a named group (rule 5).
+6. Remarks aimed at the accuser. A comment saying false allegations harm actual victims was
+   coded policing in pass 1 and 0 in pass 2. Decision: 0, since it addresses a person in the
+   case (rule 6).
+7. A comment about finding the accused's name on a wife's story was coded policing in both
+   passes but with different targets (2, then 1). Decision: 0, since it names no group; the
+   target split came from coding a comment that should not have been policing.
 
 ### Revisions the pilot forced
 
+The pilot changed two rules. Edge cases 4 to 7 were settled by rules already in the
+codebook, which I had not applied consistently, so I also moved the six policing decision
+rules onto the coding sheet itself. The revised codebook is version 0.4, and I will recode
+these 20 comments with it before starting the full sample.
+
 | Revision | Before | After |
 | --- | --- | --- |
-| [A.] | | |
+| A. Policing target, operational definition | Code only comments marked 1 on boundary policing; mark every other comment 0. Find the label the exclusion is aimed at and mark the matching value. | Decide boundary policing first. If it is 0, enter 0 for target and move on. Target never records who a comment is about, only who a policing comment shuts out. For comments marked 1, find the label the exclusion is aimed at and mark the matching value. |
+| B. Policing rule 6, gender words and double standards | Jurors, lawyers, witnesses, the accused and the accuser are people in the case, not a social group; calling them names is 0, even when several are named together. | Jurors, lawyers, witnesses, the accused and the accuser are people in the case, not a social group; calling them names is 0, even when several are named together. A gender word that points at the people in the case ("the men who did this") is not a gender group. A claim that courts or the public treat men and women differently is 0 unless the comment also pins a trait on men or women as a group. |
 
 The coded pilot data is in [pilot-codes.csv](../../data/pilot-codes.csv): one row per
 comment, with comment ID, video, channel, case, both passes' codes and seconds, but no
