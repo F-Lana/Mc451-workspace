@@ -210,8 +210,6 @@ Channel, case and like count are recorded, not judged, so they carry no text exa
   came from one channel. The pilot draws comments from all four channels so it contains
   enough policing to test the rules.
 
-Updated again after the pilot.
-
 ---
 
 ## Reliability protocol (single coder)
@@ -230,8 +228,7 @@ sway the code.
 
 **Stability check.** For the pilot, I code 20 comments (5 per channel, drawn at random),
 recode all 20 in a new order at least 48 hours later with my first codes hidden, and report
-Cohen's kappa. Alongside kappa
-I report percent agreement, because boundary policing is likely rare, and a rare code can
+Cohen's kappa. Alongside kappa I report percent agreement, because boundary policing is likely rare, and a rare code can
 pull kappa down even when almost every call matches (Lombard et al., 2002).
 
 **If a second coder were available.** They would double-code 60 of the 240 comments (a
@@ -246,8 +243,7 @@ bias of mine would show up as one channel's rate drifting away from the others.
 
 | Round | Date | Units | Statistic | Value | Cleared 0.70? | What was revised |
 | --- | --- | --- | --- | --- | --- | --- |
-| pilot test | | | | | | |
-| pilot retest | | | Cohen's kappa, percent agreement | | | |
+| pilot, pass 1 vs. pass 2 | | 20 comments | Cohen's kappa, percent agreement | Policing: .05, 60%. Target: .02, 35% | No | Target definition now starts with the policing decision; rule 6 extended to gender words for people in the case and to double-standard claims |
 
 ---
 

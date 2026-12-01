@@ -3,8 +3,6 @@
 **Author:** Funmi Osibogun
 **Codebook version:** 0.3 (see [Codebook.md](../02_Codebook/Codebook.md))
 
-The submitted version is the Google Doc; this file mirrors it.
-
 ## Part 1: Sampling plan
 
 ### Population
@@ -130,8 +128,7 @@ at least 48 hours later, with pass 1 hidden.
 
 ### Items coded
 
-I coded pass 1 on [pass 1 date], with codebook version 0.3 frozen beforehand. The 20
-comments came from all eight videos, 5 per channel, and I coded 6 of them as boundary
+I coded pass 1 with codebook version 0.3 frozen beforehand. The 20 comments came from all eight videos, 5 per channel, and I coded 6 of them as boundary
 policing. The data file, pilot-codes.csv, has one row per comment, with comment ID, video,
 channel, case, my codes from both passes, and seconds per comment.
 
@@ -142,8 +139,7 @@ channel, case, my codes from both passes, and seconds per comment.
 | Boundary policing | 20 | 60% (12 of 20) | .05 |
 | Policing target | 20 | 35% (7 of 20) | .02 |
 
-I coded pass 2 on [pass 2 date], [gap] hours after pass 1, on a sheet that showed the same
-20 comments in a new order with no pass 1 codes. The passes agreed on 12 of 20 policing
+I coded pass 2 on a sheet that showed the same 20 comments in a new order with no pass 1 codes. The passes agreed on 12 of 20 policing
 codes and 7 of 20 target codes, and both kappas are near zero, far below the .70 I would
 accept. The codebook as written did not give me stable codes. Two things drove it. In both
 passes I entered a target for comments I had coded as not policing (12 of 14 in pass 1),
