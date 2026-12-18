@@ -1,11 +1,11 @@
 # Pilot stability check: pass 1 versus pass 2 on the same 20 comments.
-# Reads data/pilot-codes.csv (one row per comment, codes from both passes).
+# Reads data/derived/pilot-codes.csv (one row per comment, codes from both passes).
 # Run from the workspace root.
 
 library(tidyverse)
 
 pilot <- read_csv(
-  "data/pilot-codes.csv",
+  "data/derived/pilot-codes.csv",
   col_types = cols(.default = col_character())
 )
 

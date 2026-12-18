@@ -9,7 +9,7 @@ channel_levels <- c("Aba N Preach", "Destiny", "Hasan Piker", "Asmongold")
 target_labels  <- c("none", "political group", "gender group", "other target")
 
 # Read the coded comments (IDs and codes only; no comment text is stored in the repo).
-codes <- read_csv("data/full-codes.csv", show_col_types = FALSE)
+codes <- read_csv("data/derived/full-codes.csv", show_col_types = FALSE)
 
 # Wrangling: like counts arrive as text such as "1.8K", so turn them into numbers,
 # label the codes, and order the channels the same way everywhere.
@@ -53,7 +53,7 @@ chi_rq1    <- suppressWarnings(chisq.test(counts_rq1))
 v_rq1      <- cramers_v(counts_rq1, adjust = FALSE)
 
 # Pilot stability: the same 20 comments coded twice by one coder.
-pilot <- read_csv("data/pilot-codes.csv", show_col_types = FALSE)
+pilot <- read_csv("data/derived/pilot-codes.csv", show_col_types = FALSE)
 kappa2 <- function(a, b) {
   lv <- sort(unique(c(a, b)))
   a <- factor(a, lv); b <- factor(b, lv)

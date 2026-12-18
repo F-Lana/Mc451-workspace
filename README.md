@@ -19,7 +19,7 @@ Preach, Destiny, Hasan Piker, Asmongold) on the Cornell 7 and Lindsay Clancy cas
 | Nov 13 | Data Wrangling in R | 50 | `11-wrangling-data.qmd` and its rendered HTML, `data/coding-form.csv` (30 rows), `data/twitch_analysis.RDS` |
 | Nov 20 | Describing Data in R | 75 | `12-describing-data-mc451.qmd` and its rendered HTML |
 | Dec 4 | Inferencing Data in R | 100 | `13-inferencing-data-mc451.qmd` and its rendered HTML |
-| Dec 4 | Full coded dataset pushed to GitHub | | [data/full-codes.csv](data/full-codes.csv) |
+| Dec 4 | Full coded dataset pushed to GitHub | | [data/derived/full-codes.csv](data/derived/full-codes.csv) |
 | Dec 18 | White Paper | 250 | [white-paper/](white-paper/), PDF at `white-paper/docs/white-paper.pdf`, live on GitHub Pages |
 | Fridays | Weekly reading journal (weeks 1 to 13 and 15; no week 14) | 140 | [01_Journal](01_Journal/) |
 

@@ -24,6 +24,10 @@ The chi-square test was not statistically significant (p = `r dec2(chi_rq1$p.val
 
 The test also had little power. With only `r n_policing` policing comments, each channel's expected count was `r min(chi_rq1$expected)`, which is right at the minimum the test needs. A difference between `r pct(lo$rate, 0)`% and `r pct(hi$rate, 0)`% would matter in practice. It would mean a viewer reading Hasan Piker's top comments runs into a group line about `r pct(hi$rate / lo$rate)` times as often as a viewer reading Destiny's. This sample cannot tell that kind of gap apart from noise, though. The honest reading is that I did not find a difference, which is not the same as finding that the audiences behave the same.
 
+## Implications
+
+For creators, the main takeaway is that a comment section can look hostile without shutting people out. Most of the harsh top comments in this sample went after people in the cases, so a creator worried about their audience pushing groups away should look at who the comments name, not just how angry they sound. When policing did show up, it mostly targeted women as a group, which gives moderators a specific thing to watch for under videos about cases that center on gender. For researchers, the results suggest that incivility and boundary policing need to be measured separately. A study that counts every insult as exclusion would overstate how often these audiences draw group lines. Finally, the codebook problems in this study point to where future work should start: a clear rule for when a comment about people in a case becomes a comment about a whole group.
+
 ## Limits
 
 The biggest limit is the single-coder design. There was no second coder, so every number in this paper depends on how I read the comments. The pilot made that worse instead of better. My two pilot passes agreed only at chance level ($\kappa$ = `r dec2(pilot_kappa_p)` for policing), and there was no re-code after I revised the codebook. On top of that, the full sample was coded with the revised codebook, and that version was never tested for stability, so I have no reliability figure for the codes the results are actually built on.

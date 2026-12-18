@@ -138,5 +138,5 @@ coding sheet, and I will recode these 20 with it before the full sample.
 | A. Target definition | Code only comments marked 1 on boundary policing; mark every other comment 0. | Decide policing first. If it is 0, target is 0. Target records who a policing comment shuts out, not who a comment is about. |
 | B. Rule 6, people in the case | Jurors, lawyers, witnesses, the accused and the accuser are people in the case, not a social group. | Adds: a gender word aimed at people in the case ("the men who did this") is not a gender group, and a claim that men and women are treated differently is 0 unless it pins a trait on one group. |
 
-The coded pilot data is in [pilot-codes.csv](../../data/pilot-codes.csv): IDs and both
+The coded pilot data is in [pilot-codes.csv](../../data/derived/pilot-codes.csv): IDs and both
 passes' codes, with no comment text.
