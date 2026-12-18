@@ -247,18 +247,7 @@
     "href": "appendix-codebook.html#examples",
     "title": "Appendix A — Codebook",
     "section": "A.4 Examples",
-    "text": "A.4 Examples\nParaphrased from the immersion reading, names removed.\n\n\n\n\n\n\n\n\n\nComment\nVariable\nCode\nWhy\n\n\n\n\nPraises the streamer for changing his mind after new facts\nBoundary policing\n0\nNo group, no membership claim\n\n\n“I’m on the left, and she belongs in jail”\nBoundary policing\n0\nSelf-placement (rule 8)\n\n\nCalls the jury “1 chad versus 11 lunatics”\nBoundary policing\n0\nPeople in the case (rule 7)\n\n\nWomen are fumbling a whole generation\nBoundary policing\n1\nLabel plus trait for the whole group\n\n\nThe Right wants to turn this into a gender war\nBoundary policing\n1\nLabel plus trait for the whole group\n\n\nMock exchange ending “- the modern left”\nPolicing target\n1 = political\nMock quote (rule 5)\n\n\nWomen preach supporting all women, then tear each other down\nPolicing target\n2 = gender\nTrait pinned on women\n\n\nTells the streamer to go after “the grifters”\nPolicing target\n3 = other\nNeither political nor gender",
-    "crumbs": [
-      "Appendices",
-      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
-    ]
-  },
-  {
-    "objectID": "appendix-codebook.html#revision-log",
-    "href": "appendix-codebook.html#revision-log",
-    "title": "Appendix A — Codebook",
-    "section": "A.5 Revision Log",
-    "text": "A.5 Revision Log\nVersion 0.3. After reading 120 top comments outside the sample, policing target was cut to political, gender, and other, because no top comment called someone a fake member, told someone to leave, or attacked another commentator’s audience. Nine decision rules and all examples come from that reading.\nVersion 0.4. After the pilot, the policing target definition starts with the policing decision, so a comment coded 0 always gets target 0, and rule 7 now covers gender words aimed at people in the case. Both changes came from disagreements between the two pilot passes.\n\n\n\n\nTajfel, H., & Turner, J. C. (1979). An integrative theory of intergroup conflict. In W. G. Austin & S. Worchel (Eds.), The social psychology of intergroup relations (pp. 33–47). Brooks/Cole.",
+    "text": "A.4 Examples\nParaphrased from the immersion reading, names removed.\n\n\n\n\n\n\n\n\n\nComment\nVariable\nCode\nWhy\n\n\n\n\nPraises the streamer for changing his mind after new facts\nBoundary policing\n0\nNo group, no membership claim\n\n\n“I’m on the left, and she belongs in jail”\nBoundary policing\n0\nSelf-placement (rule 8)\n\n\nCalls the jury “1 chad versus 11 lunatics”\nBoundary policing\n0\nPeople in the case (rule 7)\n\n\nWomen are fumbling a whole generation\nBoundary policing\n1\nLabel plus trait for the whole group\n\n\nThe Right wants to turn this into a gender war\nBoundary policing\n1\nLabel plus trait for the whole group\n\n\nMock exchange ending “- the modern left”\nPolicing target\n1 = political\nMock quote (rule 5)\n\n\nWomen preach supporting all women, then tear each other down\nPolicing target\n2 = gender\nTrait pinned on women\n\n\nTells the streamer to go after “the grifters”\nPolicing target\n3 = other\nNeither political nor gender\n\n\n\n\n\n\n\nTajfel, H., & Turner, J. C. (1979). An integrative theory of intergroup conflict. In W. G. Austin & S. Worchel (Eds.), The social psychology of intergroup relations (pp. 33–47). Brooks/Cole.",
     "crumbs": [
       "Appendices",
       "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
