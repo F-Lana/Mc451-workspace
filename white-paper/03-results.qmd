@@ -1,0 +1,121 @@
+# Results
+
+```{r}
+#| label: setup
+#| include: false
+source("white-paper/_setup.R")
+by_ct <- analysis %>%
+  filter(boundary_policing == 1) %>%
+  count(channel, target, .drop = FALSE) %>%
+  filter(target != "none")
+by_ct_plot <- by_ct %>% filter(n > 0)
+ct <- function(ch, t) by_ct$n[by_ct$channel == ch & by_ct$target == t]
+likes_med <- analysis %>% group_by(policing) %>% summarize(med = median(likes, na.rm = TRUE))
+med_pol   <- likes_med$med[likes_med$policing == "policing"]
+med_non   <- likes_med$med[likes_med$policing == "no policing"]
+case_rate <- function(cs) pct(by_case$rate[by_case$case == cs])
+case_n    <- function(cs) by_case$policing[by_case$case == cs]
+case_tot  <- function(cs) by_case$comments[by_case$case == cs]
+```
+
+## Descriptive Statistics
+
+The analysis dataset held `r num(n_total)` comments, `r n_total / 4` from each of the four channels. By case, `r case_tot("Cornell 7")` comments came from Cornell 7 videos and `r case_tot("Lindsay Clancy")` from Lindsay Clancy videos, since Aba N Preach only covered the Clancy trial.
+
+Boundary policing was rare. Of the `r num(n_total)` comments, `r n_policing` (`r pct(pct_policing)`%) drew a group line, and the other `r num(n_total - n_policing)` did not. By channel, Hasan Piker's comments had the most policing at `r ch_n("Hasan Piker")` of 60 (`r ch_rate("Hasan Piker")`%), followed by Asmongold at `r ch_n("Asmongold")` (`r ch_rate("Asmongold")`%), with Aba N Preach and Destiny at `r ch_n("Aba N Preach")` each (`r ch_rate("Aba N Preach")`%). By case, `r case_n("Cornell 7")` of the Cornell 7 comments (`r case_rate("Cornell 7")`%) and `r case_n("Lindsay Clancy")` of the Clancy comments (`r case_rate("Lindsay Clancy")`%) policed a boundary. @tbl-channel shows the counts for every channel.
+
+For policing target, the `r num(n_total - n_policing)` comments without policing are all coded 0 (none). Among the `r n_policing` policing comments, `r tg_n("gender group")` targeted a gender group, `r tg_n("other target")` targeted some other group, and `r tg_n("political group")` targeted a political group. Not one policing comment called someone a fake fan or attacked another commentator's audience.
+
+Like counts were spread out, from `r num(min(analysis$likes))` to `r num(max(analysis$likes))`, with a median of `r num(round(median(analysis$likes)))`. The median policing comment had `r num(med_pol)` likes and the median comment without policing had `r num(med_non)`.
+
+```{r}
+#| label: tbl-channel
+#| tbl-cap: "Boundary policing and its targets, by channel. Rate is the percent of each channel's comments coded as policing."
+by_channel %>%
+  left_join(
+    by_ct %>% pivot_wider(names_from = target, values_from = n, values_fill = 0),
+    by = "channel"
+  ) %>%
+  transmute(
+    Channel = as.character(channel),
+    Comments = comments,
+    Policing = policing,
+    `Rate (%)` = round(rate, 1),
+    Political = `political group`,
+    Gender = `gender group`,
+    Other = `other target`
+  ) %>%
+  bind_rows(tibble(
+    Channel = "Total", Comments = n_total, Policing = n_policing,
+    `Rate (%)` = round(pct_policing, 1),
+    Political = tg_n("political group"), Gender = tg_n("gender group"), Other = tg_n("other target")
+  )) %>%
+  knitr::kable(align = "lrrrrrr")
+```
+
+## Figures
+
+@fig-rate shows the share of each channel's comments that policed a boundary. Hasan Piker's and Asmongold's comment sections had the highest rates, and Aba N Preach's and Destiny's were tied at the lowest.
+
+```{r}
+#| label: fig-rate
+#| fig-cap: "Percent of top comments coded as boundary policing, by channel (60 comments per channel)."
+#| fig-alt: "A bar chart of policing rates by channel. Hasan Piker is highest at about 13 percent, Asmongold is next at 10 percent, and Aba N Preach and Destiny are tied at 5 percent."
+#| fig-width: 7
+#| fig-height: 4
+by_channel %>%
+  ggplot(aes(x = channel, y = rate)) +
+  geom_col(fill = "#2E6F95", width = 0.6) +
+  geom_text(aes(label = paste0(policing, " of ", comments)), vjust = -0.5, size = 3.5) +
+  scale_y_continuous(limits = c(0, max(by_channel$rate) * 1.2),
+                     labels = function(x) paste0(x, "%")) +
+  labs(x = NULL, y = "Comments coded as policing") +
+  theme_v2v()
+```
+
+@fig-targets breaks the `r n_policing` policing comments down by target. Gender targets made up most of Asmongold's policing, while most of Hasan Piker's policing went to other targets.
+
+```{r}
+#| label: fig-targets
+#| fig-cap: "Targets of the boundary-policing comments, by channel."
+#| fig-alt: "A stacked bar chart of policing comments by target for each channel. Asmongold's six are mostly gender targets, Hasan Piker's eight are mostly other targets, and Aba N Preach and Destiny each have three spread across targets."
+#| fig-width: 7
+#| fig-height: 4
+by_ct_plot %>%
+  mutate(target = fct_drop(target)) %>%
+  ggplot(aes(x = channel, y = n, fill = target)) +
+  geom_col(width = 0.6) +
+  scale_fill_manual(values = c("political group" = "#E07A1F",
+                               "gender group" = "#2E6F95",
+                               "other target" = "#8AA29E")) +
+  scale_y_continuous(breaks = 0:10) +
+  labs(x = NULL, y = "Policing comments", fill = "Target") +
+  theme_v2v()
+```
+
+## The Test
+
+RQ1 asks whether the rate of boundary policing differs across the four channels' audiences. Both variables are categories, so I used a chi-square test of independence on the four-by-two table of channel by policing. Every cell's expected count was `r min(chi_rq1$expected)` or more, which meets the test's minimum of five.
+
+```{r}
+#| label: chi-square
+#| include: false
+chi_rq1
+v_rq1
+```
+
+The rate of boundary policing did not differ significantly across the channels, $\chi^2$(`r chi_rq1$parameter`, N = `r n_total`) = `r formatC(chi_rq1$statistic, format = "f", digits = 2)`, p = `r dec2(chi_rq1$p.value)`, Cramér's V = `r dec2(v_rq1$Cramers_v)`.
+
+RQ2 is reported as counts in @tbl-channel and @fig-targets. With `r n_policing` policing comments split into three targets across four channels, most cells hold zero to two comments, which is too few for a test.
+
+## Qualitative Themes
+
+I reread every comment coded as policing, along with the comments that came close, and sorted them into themes. To protect the commenters, I describe the examples or quote only short pieces of them.
+
+**Women as a group.** The biggest single pattern was policing aimed at women as a whole, with `r tg_n("gender group")` comments. These comments took something about the trial and turned it into a claim about what women are like. One comment was a made-up exchange in which "Women" chant "believe all women" until the accused confesses, and then switch to blaming her husband. One commenter, who said she was a woman herself, told women as a whole to grow up. Another described the Clancy trial as the white women's version of the OJ trial. This theme was concentrated in Asmongold's comments, where `r ct("Asmongold", "gender group")` of the `r ch_n("Asmongold")` policing comments targeted women.
+
+**Institutions and national groups.** In Hasan Piker's comments, policing mostly went after groups that are not political parties or genders, with `r ct("Hasan Piker", "other target")` of `r ch_n("Hasan Piker")` coded as other targets. These comments named fraternities as places "infamous" for assaults, described campus police as protecting the university's money and not its students, and called out "Americans' obsession with punishment." These comments were mostly on the side of the accuser or of Clancy's mental-health defense. They were still policing, because each one pinned a negative trait on a whole labeled group.
+
+**The jury as the target.** The harshest comments in the sample often did not count as policing at all, because they went after people in the case. Under the Clancy jury video, comments said the jurors had "main character syndrome," that "every single one of these women" had asked to speak to a manager, and that the holdout juror was the only one with integrity. They used gendered language, but they were about the specific jurors, so rule 7 coded them 0. This theme shows how much of the hostility in these comment sections went toward individuals and not toward groups.
+
+**Political labels were rare.** Even though all four channels are political commentary, only `r tg_n("political group")` policing comments targeted a political group. One comment said that all the feminists who demand gender equality "suddenly don't want it," and another said conservatives "obsess over women giving birth" but don't care when the system fails mothers. The cases were framed mostly as gender fights, not party fights, and the targets follow that framing.

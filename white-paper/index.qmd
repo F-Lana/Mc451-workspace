@@ -1,0 +1,11 @@
+# Abstract {.unnumbered}
+
+```{r}
+#| label: setup-abstract
+#| include: false
+source("white-paper/_setup.R")
+```
+
+Comment sections are where viewers see how an audience reacts to a story, and they are also where people get told who belongs. This study asked how often top YouTube comments under political commentators' videos police group boundaries, and which groups they shut out. Drawing on social identity theory, I coded `r num(n_total)` top comments, `r n_total / 4` each under videos by Aba N Preach, Destiny, Hasan Piker, and Asmongold about two widely followed 2026 cases, the Cornell 7 allegations and the Lindsay Clancy trial. Each comment was coded for boundary policing (naming a group and pinning a negative trait on it, calling someone a fake member, or telling someone to leave) and, when present, for its target. Policing was rare, appearing in `r n_policing` comments (`r pct(pct_policing)`%), and its rate did not differ significantly across the four audiences, $\chi^2$(`r chi_rq1$parameter`, N = `r n_total`) = `r formatC(chi_rq1$statistic, format = "f", digits = 2)`, p = `r dec2(chi_rq1$p.value)`, with a small effect size (Cramér's V = `r dec2(v_rq1$Cramers_v)`). The policing that did appear mostly targeted women as a group or institutions such as fraternities and campus police, and rarely a political party, even though all four channels are political. The harshest comments in the sample were aimed at the jurors and others in the cases, not at groups. The findings suggest that comment sections under political commentary police membership less than their hostility suggests, but a single-coder design with weak pilot reliability means the channel comparison needs a second coder before it can be trusted.
+
+References follow APA 7th edition.

@@ -1,0 +1,33 @@
+# Discussion
+
+```{r}
+#| label: setup-discussion
+#| include: false
+source("white-paper/_setup.R")
+hi <- by_channel %>% slice_max(rate, n = 1, with_ties = FALSE)
+lo <- by_channel %>% slice_min(rate, n = 1, with_ties = FALSE)
+```
+
+## Answering the Question
+
+To answer RQ1, boundary policing showed up in about one in `r round(100 / pct_policing)` top comments (`r pct(pct_policing)`%), and the rate did not differ significantly across the four channels' audiences. The rates ranged from `r pct(lo$rate)`% for Aba N Preach and Destiny to `r pct(hi$rate)`% for Hasan Piker, a gap that could easily come from chance in a sample this size. For RQ2, the policing that did happen mostly targeted women as a group or other labeled groups like fraternities, campus police, and Americans. Only `r tg_n("political group")` comments targeted a political group. The main target looked different by channel, with gender targets in Asmongold's comments and institutional ones in Hasan Piker's, but those counts are too small to test.
+
+Social identity theory expected policing to happen, and it did. Every policing comment named an out-group and pinned a negative trait on it, which is the core move the theory describes [@tajfel1979]. Some of the theory's predictions did not show up, though. The black sheep effect [@marques1988] suggested some comments would turn inward and call people fake members of the audience. Not one comment did that, in the sample or in the immersion reading. The policing went outward, at groups the commenters were not part of or were rejecting. One reason may be the cases themselves. Both cases are about strangers, so the obvious out-groups were the groups those strangers stood for, like women, fraternities, or juries, and not other fans.
+
+The results also line up with @rossini2022, who found that intolerance is much rarer than plain incivility. These comment sections were full of insults, but most of the insults went at the accused, the accuser, or the jurors. Only a small share went at whole groups. If I had coded for incivility, the rate would have been far higher than `r pct(pct_policing)`%.
+
+The gender pattern fits what @marwick2018 describe, where women as a group get framed as the opposing side. It showed up most clearly in Asmongold's comments, the one right-leaning audience in the sample. That fits the idea that audiences settle into their own norms [@rajadesingan2020], but with `r ch_n("Asmongold")` policing comments under one commentator, it is a pattern to test in a bigger sample, not a finding.
+
+## Significance and Size
+
+The chi-square test was not statistically significant (p = `r dec2(chi_rq1$p.value)`), so I cannot say the four audiences police boundaries at different rates. The effect size, Cramér's V = `r dec2(v_rq1$Cramers_v)`, is small. Even if a larger sample made the same difference significant, a V that size would mean that knowing which channel a comment came from tells you very little about whether it polices a boundary.
+
+The test also had little power. With only `r n_policing` policing comments, each channel's expected count was `r min(chi_rq1$expected)`, which is right at the minimum the test needs. A difference between `r pct(lo$rate, 0)`% and `r pct(hi$rate, 0)`% would matter in practice. It would mean a viewer reading Hasan Piker's top comments runs into a group line about `r pct(hi$rate / lo$rate)` times as often as a viewer reading Destiny's. This sample cannot tell that kind of gap apart from noise, though. The honest reading is that I did not find a difference, which is not the same as finding that the audiences behave the same.
+
+## Limits
+
+The biggest limit is the single-coder design. One person built the codebook and checked every code, so every number in this paper depends on how I read the comments. The pilot made that worse instead of better. My two pilot passes agreed only at chance level ($\kappa$ = `r dec2(pilot_kappa_p)` for policing), both passes were coded on the same day instead of 48 hours apart, and there was no re-code after I revised the codebook. On top of that, an AI assistant applied the revised codebook to the full sample and I reviewed its codes. That process was never tested for stability, so I have no reliability figure for the codes the results are actually built on.
+
+A second coder would have changed this in a specific way. If someone else had coded a subset of the comments on their own, without seeing my codes, intercoder agreement would show whether the line I drew is one other people would draw too. The finding most at risk is the channel comparison in RQ1, and specifically the line between attacking people in the case and attacking a group. Many of the Clancy comments used gendered language about the jurors. Rule 7 coded those 0. A second coder who read "these women" as women in general would have coded a lot of them as gender policing, which would raise Aba N Preach's rate the most, since the jury video is one of its two. Hasan Piker's high rate is also at risk, because it depends on counting institutions like campus police as labeled groups. A second coder might reasonably disagree with that.
+
+There are other limits too. Top comments are ranked by YouTube, so the sample shows the most-liked slice of each comment section and leaves out everything below it, which is also where most bots sit. The data is a one-day snapshot, so comments that were deleted before December 1 are missing. Destiny's videos came from clip channels, whose commenters may not match his main channel's audience. Aba N Preach only covered the Clancy trial, so the channels did not see the exact same pair of cases. Finally, `r num(n_total)` comments from `r n_distinct(analysis$video_id)` videos can describe these audiences on these two cases. They can't describe political YouTube as a whole.

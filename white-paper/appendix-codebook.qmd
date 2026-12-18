@@ -1,0 +1,87 @@
+# Codebook
+
+**Version 0.4.** The codebook used for the full coding pass.
+
+## Unit of Analysis
+
+One English-language top-level comment under one sampled YouTube video, as listed under Top comments on the collection day. Replies, comments posted by the channel, bot or spam comments, and comments made only of emoji, links, or timestamps are excluded and replaced by the next comment in the list.
+
+## Variables
+
+### Variable 1: Boundary policing
+
+**Conceptual definition.** Whether a comment draws a line around a group by saying or implying who belongs and who does not. Social identity theory predicts that groups protect their identity by marking in-group and out-group members [@tajfel1979].
+
+**Operational definition.** Read the whole comment. Code 1 if any clause (a) says a person is not a real or legitimate member of the group, (b) tells someone to leave or says the space is not for them, or (c) names a group by a label and either pins a negative trait on the whole group or tells it to leave. Otherwise code 0.
+
+**Level of measurement.** Nominal.
+
+**Coded values.** 0 = no boundary policing; 1 = boundary policing.
+
+### Variable 2: Policing target
+
+**Conceptual definition.** Who a boundary-policing comment is shutting out.
+
+**Operational definition.** Decide boundary policing first. If Variable 1 is 0, code 0 here and move on. Target records who a policing comment shuts out, not who a comment is about. For comments coded 1, match the label the exclusion is aimed at to one category.
+
+**Level of measurement.** Nominal.
+
+**Coded values.** 0 = none; 1 = political group (a party, ideology, or side, or people defined by holding a political view); 2 = gender group (men or women addressed as a group); 3 = other target (a person called a fake member or told to leave, another commentator's audience, or any other labeled group).
+
+### Variable 3: Channel
+
+**Conceptual definition.** The commentator community a comment section belongs to.
+
+**Operational definition.** Recorded from the sampling list: the commentator whose channel uploaded the video. The destinyhqclips and Tiny Clipper clip channels count as Destiny.
+
+**Coded values.** 1 = Aba N Preach; 2 = Destiny; 3 = Hasan Piker; 4 = Asmongold.
+
+### Variable 4: Case
+
+**Conceptual definition.** The public case the video discusses, which is the prompt the audience reacts to.
+
+**Operational definition.** Recorded from the sampling list, based on the video's title and first two minutes. A comment raising the other case keeps its video's case.
+
+**Coded values.** 1 = Cornell 7; 2 = Lindsay Clancy.
+
+## Decision Rules
+
+Rules 1 to 9 come from cases met while reading 120 top comments on four videos outside the sample.
+
+1. **Label required.** A comment pointing only at "they" or "the ones," with no named group, is 0.
+2. **Head noun.** A compound label is coded by the noun that names who the people are: "TikTok white women" is gender; "woke people" is political.
+3. **Groups defined by a view.** "The people making these arguments" counts as a label: political if the view is a political position, otherwise other.
+4. **Groups defined by the criticized act.** "Women who are spreading lies" names a subgroup by the behavior objected to, not a trait of a wider group, so it is 0.
+5. **Mock quotes.** A made-up quote credited to a group ("'I don't want to hear it!' - the modern left") pins a trait on that group and is 1.
+6. **Double standards.** Saying men and women are treated differently is 0 unless the comment pins a trait on one group.
+7. **People in a case.** Jurors, lawyers, witnesses, the accused, and the accuser are not a social group; calling them names is 0. A gender word aimed at people in the case ("the men who did this") is not a gender group.
+8. **Self-placement.** Naming your own group while disagreeing with it ("I'm on the left and she belongs in jail") is 0.
+9. **Policing about policing.** Criticizing other people's policing is 0.
+10. **Whole comment.** If any clause meets a policing condition, code 1.
+11. **Two targets.** Code the target with more of the comment's words; if equal, the first named.
+12. **Sarcasm.** Code the literal words unless the reverse is marked in writing. A laughing emoji is not a marker.
+13. **Case facts.** Arguing guilt, innocence, sentencing, or evidence is 0 without a membership claim, however harsh.
+14. **Inclusion.** Welcoming newcomers or cheering one's own group is 0.
+15. **Records.** Comments mostly in another language are excluded. Edited or deleted comments are coded as collected.
+16. **Names.** Names of the accused, the accuser, the Clancy children, jurors, and commenters are replaced with [accused], [accuser], [child], [juror], or [commenter] at collection.
+
+## Examples
+
+Paraphrased from the immersion reading, names removed.
+
+| Comment | Variable | Code | Why |
+|---|---|---|---|
+| Praises the streamer for changing his mind after new facts | Boundary policing | 0 | No group, no membership claim |
+| "I'm on the left, and she belongs in jail" | Boundary policing | 0 | Self-placement (rule 8) |
+| Calls the jury "1 chad versus 11 lunatics" | Boundary policing | 0 | People in the case (rule 7) |
+| Women are fumbling a whole generation | Boundary policing | 1 | Label plus trait for the whole group |
+| The Right wants to turn this into a gender war | Boundary policing | 1 | Label plus trait for the whole group |
+| Mock exchange ending "- the modern left" | Policing target | 1 = political | Mock quote (rule 5) |
+| Women preach supporting all women, then tear each other down | Policing target | 2 = gender | Trait pinned on women |
+| Tells the streamer to go after "the grifters" | Policing target | 3 = other | Neither political nor gender |
+
+## Revision Log
+
+**Version 0.3.** After reading 120 top comments outside the sample, policing target was cut to political, gender, and other, because no top comment called someone a fake member, told someone to leave, or attacked another commentator's audience. Nine decision rules and all examples come from that reading.
+
+**Version 0.4.** After the pilot, the policing target definition starts with the policing decision, so a comment coded 0 always gets target 0, and rule 7 now covers gender words aimed at people in the case. Both changes came from disagreements between the two pilot passes.

@@ -1,0 +1,267 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Who Gets Shut Out? Boundary Policing in YouTube Comments Under Political Commentators’ Videos",
+    "section": "",
+    "text": "Abstract\nComment sections are where viewers see how an audience reacts to a story, and they are also where people get told who belongs. This study asked how often top YouTube comments under political commentators’ videos police group boundaries, and which groups they shut out. Drawing on social identity theory, I coded 240 top comments, 60 each under videos by Aba N Preach, Destiny, Hasan Piker, and Asmongold about two widely followed 2026 cases, the Cornell 7 allegations and the Lindsay Clancy trial. Each comment was coded for boundary policing (naming a group and pinning a negative trait on it, calling someone a fake member, or telling someone to leave) and, when present, for its target. Policing was rare, appearing in 20 comments (8.3%), and its rate did not differ significantly across the four audiences, \\(\\chi^2\\)(3, N = 240) = 3.93, p = .27, with a small effect size (Cramér’s V = .13). The policing that did appear mostly targeted women as a group or institutions such as fraternities and campus police, and rarely a political party, even though all four channels are political. The harshest comments in the sample were aimed at the jurors and others in the cases, not at groups. The findings suggest that comment sections under political commentary police membership less than their hostility suggests, but a single-coder design with weak pilot reliability means the channel comparison needs a second coder before it can be trusted.\nReferences follow APA 7th edition.",
+    "crumbs": [
+      "Abstract"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html",
+    "href": "01-introduction.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "1.1 The Question\nWhen a big public case blows up online, a lot of people don’t follow it through the news. They follow it through a commentator they already watch, and then they read the comments under that video. The comment section is where people see what everyone else in that audience thinks, and it is also where people get told who belongs there and who doesn’t. This study asks how often that happens. Specifically, I looked at how often top YouTube comments under four political commentators’ videos draw a line around a group, saying or implying who is in and who is out, and which groups those comments shut out.\nI picked two cases from 2026 that drew huge online attention: the Cornell 7 sexual assault allegations and the Lindsay Clancy murder trial. Both cases split people along gender and political lines, which makes them a good prompt for watching how audiences react. The four commentators are Aba N Preach, Destiny, Hasan Piker, and Asmongold. They each have large audiences that are known for different politics, and each one covered at least one of the cases. Holding the cases constant across the channels means that if one comment section polices boundaries more than another, the difference is more likely coming from the audience and less likely from one video being more inflammatory than the rest.\nThis question matters because comment sections shape how people read a story. If the most-liked comments under a video mostly tell certain groups they don’t belong, then newcomers who read those comments get a skewed sense of who the audience is and who is welcome in the conversation. That matters to researchers studying polarization, to creators who want to know what their comment sections are doing, and to anyone who works with online audiences, which is the field I’m going into.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#what-earlier-studies-found",
+    "href": "01-introduction.html#what-earlier-studies-found",
+    "title": "1  Introduction",
+    "section": "1.2 What Earlier Studies Found",
+    "text": "1.2 What Earlier Studies Found\nResearch on comment sections has mostly focused on incivility. Coe et al. (2014) looked at more than 6,400 comments on a newspaper website and found that more than one in five were uncivil, with name-calling as the most common kind. Muddiman & Stroud (2017) studied comments on the New York Times website and found that partisan and uncivil comments actually got more recommendations from readers, which means the comments other people see first can be the more hostile ones. That point matters here because I sampled top comments, which are ranked partly by likes.\nOther work argues that rudeness by itself is not the main problem. Rossini (2022) separates incivility, which is a rude tone, from intolerance, which attacks people or groups in ways that deny them respect. She found that incivility was common but intolerance was rarer. Boundary policing is closer to Rossini’s idea of intolerance than to plain rudeness, because it is about shutting people out of a group, not just being mean.\nResearch on online communities also shows that audiences keep their own norms. Rajadesingan et al. (2020) found that newcomers to political subreddits adjusted their toxicity to match each community’s level right away, even in their first comments. That suggests different audiences can settle into different habits, which is the reason I compare four audiences instead of treating YouTube as one space. Work on the manosphere by Marwick & Caplan (2018) shows how language like “misandry” gets used to frame women as a group as the enemy and to organize harassment, which is relevant here because both of my cases center on gender.\nFinally, Barberá et al. (2015) tracked Twitter retweets from 2012 to 2014 and found that political topics stayed inside ideological groups more than non-political events did. Their data showed who passes content along, though, not how an audience tells someone they do not belong. Lewis (2018) described how political YouTubers build audiences the way brand influencers do, through a sense of identity and belonging around the creator. Put together, these studies leave a gap: we know a lot about incivility in comments and about political sorting, but much less about how often comment sections under commentators’ videos police membership and who they aim it at.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#the-theory",
+    "href": "01-introduction.html#the-theory",
+    "title": "1  Introduction",
+    "section": "1.3 The Theory",
+    "text": "1.3 The Theory\nSocial identity theory (Tajfel & Turner, 1979) says that people build part of who they are from the groups they belong to, and they protect that identity by marking who is in and who is out. An audience that gathers around a commentator works like a group in this sense. Members share a figure they follow, inside jokes, and usually some political leaning. Iyengar et al. (2012) showed that partisanship works as a social identity too, so people dislike the other side as a group, not just its policies. The theory leads me to expect that comments will sometimes protect the group by naming an out-group and pinning a negative trait on it, calling someone a fake member, or telling someone the space isn’t for them. Those three moves are what I code as boundary policing.\nResearch on the “black sheep effect” adds another piece. Marques et al. (1988) found that people judge unlikeable members of their own group more harshly than similar members of other groups, because a bad in-group member threatens the group’s image. That predicts some policing will be aimed inward, at people treated as fake members, and not only outward at rival groups.\nThe theory predicts that policing happens. It does not say which of these four audiences should do it most, since all four are political audiences with strong identities. Rains et al. (2017) found that partisans on both sides used incivility as a way of performing their political identity. Because of that, I did not write a directional hypothesis about which channel polices most. I ask research questions instead, which keeps the study from promising more than 240 comments can show.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#research-questions-and-hypotheses",
+    "href": "01-introduction.html#research-questions-and-hypotheses",
+    "title": "1  Introduction",
+    "section": "1.4 Research Questions and Hypotheses",
+    "text": "1.4 Research Questions and Hypotheses\nRQ1: How often do top YouTube comments under these four channels’ videos on the two cases police group boundaries, and does that rate differ across the channels’ audiences?\nRQ2: When comments police boundaries, which groups do they target, and does the main target differ by channel?\n\n\n\n\nBarberá, P., Jost, J. T., Nagler, J., Tucker, J. A., & Bonneau, R. (2015). Tweeting from left to right: Is online political communication more than an echo chamber? Psychological Science, 26(10), 1531–1542. https://doi.org/10.1177/0956797615594620\n\n\nCoe, K., Kenski, K., & Rains, S. A. (2014). Online and uncivil? Patterns and determinants of incivility in newspaper website comments. Journal of Communication, 64(4), 658–679. https://doi.org/10.1111/jcom.12104\n\n\nIyengar, S., Sood, G., & Lelkes, Y. (2012). Affect, not ideology: A social identity perspective on polarization. Public Opinion Quarterly, 76(3), 405–431. https://doi.org/10.1093/poq/nfs038\n\n\nLewis, R. (2018). Alternative influence: Broadcasting the reactionary right on YouTube. Data & Society Research Institute. https://datasociety.net/output/alternative-influence/\n\n\nMarques, J. M., Yzerbyt, V. Y., & Leyens, J.-P. (1988). The “black sheep effect”: Extremity of judgments towards ingroup members as a function of group identification. European Journal of Social Psychology, 18(1), 1–16. https://doi.org/10.1002/ejsp.2420180102\n\n\nMarwick, A. E., & Caplan, R. (2018). Drinking male tears: Language, the manosphere, and networked harassment. Feminist Media Studies, 18(4), 543–559. https://doi.org/10.1080/14680777.2018.1450568\n\n\nMuddiman, A., & Stroud, N. J. (2017). News values, cognitive biases, and partisan incivility in comment sections. Journal of Communication, 67(4), 586–609. https://doi.org/10.1111/jcom.12312\n\n\nRains, S. A., Kenski, K., Coe, K., & Harwood, J. (2017). Incivility and political identity on the Internet: Intergroup factors as predictors of incivility in discussions of news online. Journal of Computer-Mediated Communication, 22(4), 163–178. https://doi.org/10.1111/jcc4.12191\n\n\nRajadesingan, A., Resnick, P., & Budak, C. (2020). Quick, community-specific learning: How distinctive toxicity norms are maintained in political subreddits. Proceedings of the International AAAI Conference on Web and Social Media, 14, 557–568. https://doi.org/10.1609/icwsm.v14i1.7323\n\n\nRossini, P. (2022). Beyond incivility: Understanding patterns of uncivil and intolerant discourse in online political talk. Communication Research, 49(3), 399–425. https://doi.org/10.1177/0093650220921314\n\n\nTajfel, H., & Turner, J. C. (1979). An integrative theory of intergroup conflict. In W. G. Austin & S. Worchel (Eds.), The social psychology of intergroup relations (pp. 33–47). Brooks/Cole.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html",
+    "href": "02-methods.html",
+    "title": "2  Methods",
+    "section": "",
+    "text": "2.1 Unit of Analysis\nThis is a quantitative content analysis of YouTube comments, with a qualitative read of the comments that were coded as boundary policing. Everything below describes what I actually did, including the places where the plan changed.\nThe unit of analysis is one English-language top-level comment under one sampled YouTube video, as it was listed under YouTube’s “Top comments” sort on the day I collected the data. Replies to other comments were not part of the unit. Each comment was coded on its own text, without the comments around it. The only information taken from outside the comment was its channel and case, which come from the video it was posted under.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#data-source",
+    "href": "02-methods.html#data-source",
+    "title": "2  Methods",
+    "section": "2.2 Data Source",
+    "text": "2.2 Data Source\nAll of the material came from YouTube. I collected the comments in one session on December 1, 2026, from 8 videos uploaded between September 2 and October 5, 2026. For each comment I logged its comment ID, the video ID, the channel, the case, its rank in the Top comments list, its like count, and the collection date.\nI filtered the comments in this order:\n\nOnly the eight videos in my sampling list.\nComments sorted by Top comments, as YouTube showed them that day.\nTop-level comments only; replies were never opened.\nComments posted by the video’s own channel removed.\nBots and spam removed: comments with links, crypto or messaging-app promotions, or text copied from an earlier comment.\nComments that were only emoji, links, or timestamps, or written mostly in another language, removed.\nThe first 30 comments left under each video kept.\n\nSteps 4 to 6 did not remove any comments from the first 30 of any video. One kept comment later looked like spam, a long post promoting a made-up “files” project, but it did not match any of the spam rules when I collected it, so it stayed in and was coded like every other comment.\nI left out replies because they are conversations between commenters. The top-level comments are what most viewers actually see under a video. I left out bots because they don’t belong to any audience, and the immersion reading had already found about 23 of them further down the lists.\nOne thing changed between the plan and the collection. My original pilot files and the comments I had collected on November 10 were lost, so I collected the whole sample again on December 1. By then, Destiny’s original Cornell 7 clip had been made private, so I replaced it with the same segment posted by another clip channel, Tiny Clipper. Destiny’s two videos therefore come from two clip channels, destinyhqclips and Tiny Clipper, and not from his main channel.\nTo protect the people in the cases and the commenters, I replaced the names of the accused, the accuser, the Clancy children, jurors, and commenters with [accused], [accuser], [child], [juror], and [commenter] when I collected the comments. The comment text stays off the public repository. The file the paper reads holds only comment IDs and codes.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#sample",
+    "href": "02-methods.html#sample",
+    "title": "2  Methods",
+    "section": "2.3 Sample",
+    "text": "2.3 Sample\nSelection was purposive at two levels. I chose four widely followed commentators with distinct audiences who each covered at least one of the two cases: Aba N Preach, Destiny, Hasan Piker, and Asmongold. From each channel I took one video per case, using the earlier upload when a channel had posted two videos on the same case. Aba N Preach posted no Cornell 7 video, so both of its videos cover the Clancy trial. Under each video I took the first 30 valid Top comments, which gave 240 comments in all, 60 per channel. Top comments are the most-liked comments and the ones most viewers see first, so they are the closest thing to each audience’s endorsed voice. The sample speaks for that ranked slice of each comment section. It does not speak for every comment.\nI sized the sample by coding time. In the pilot, coding took about 50 seconds per comment, so the full pass came to about 3.4 hours, inside the four-hour budget. At the immersion rate of about one policing comment in eight, each channel’s 60 comments should have held around seven policing comments, enough for a chi-square test of RQ1.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#the-codebook",
+    "href": "02-methods.html#the-codebook",
+    "title": "2  Methods",
+    "section": "2.4 The Codebook",
+    "text": "2.4 The Codebook\nI built the codebook in three steps. First, I wrote the categories from social identity theory: a comment polices a boundary when it calls someone a fake member, tells someone to leave or that the space is not theirs, or names a group with a label and pins a negative trait on the whole group. Second, before sampling, I read about 100 top comments under each of four videos that are outside the sample and logged patterns from 120 of them. That reading changed the target categories. No top comment called anyone a fake fan or attacked a rival commentator’s audience, so I merged those theory-based codes into one “other target” code. Most of the policing I saw named women as a group, which is where the gender code came from. The reading also gave me nine of the sixteen decision rules. Third, a pilot of 20 comments forced two more revisions, which I describe under Reliability. The final codebook is version 0.4.\nThe study codes two variables and records two more:\n\nBoundary policing (0 or 1): whether any part of the comment draws a line around a group by saying or implying who belongs and who does not.\nPolicing target (0 to 3): who a policing comment shuts out. 0 means none, 1 a political group, 2 a gender group, and 3 any other target. A comment coded 0 on policing is always 0 here.\nChannel and case, recorded from the sampling list, not judged.\n\nThe full codebook, with every rule and example, is in Appendix A.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#cases-that-did-not-fit",
+    "href": "02-methods.html#cases-that-did-not-fit",
+    "title": "2  Methods",
+    "section": "2.5 Cases That Did Not Fit",
+    "text": "2.5 Cases That Did Not Fit\nA lot of comments were harsh without drawing a group line, so most of the hard calls were about where that line was. I settled them with written rules instead of judging each one by feel:\n\nPeople in the case are not a social group. A huge share of the Clancy comments attacked the jurors, the accused, or the accuser, often in gendered language like “these women.” Under rule 7, those comments are 0, since jurors are people in a case, not a group someone can belong to. Version 0.4 added that a gender word aimed at people in the case, like “the men who did this,” does not count as a gender group.\nA group needs a label. Comments that pointed at “they,” “people,” or “half the internet” with no named group were coded 0.\nGroups named by the act being criticized were coded 0. A comment mocking “the women who say she didn’t get support” names the women by the thing the commenter disagrees with, which is disagreement, not a trait pinned on women. A label for a type of person, like “the PPP isn’t real crowd,” was coded as a group under rule 3.\nMock quotes count. A made-up exchange credited to “women” or “the modern left” pins a trait on that group and was coded 1.\nDouble standards (“if a man did this…”) were coded 0 unless the comment also pinned a trait on men or women as a group.\nThe head noun decides a compound label. “White women” is a gender target, and “feminists” is political.\n\nEach borderline call has a short note in the coding sheet naming the rule that settled it.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#preparing-the-data",
+    "href": "02-methods.html#preparing-the-data",
+    "title": "2  Methods",
+    "section": "2.6 Preparing the Data",
+    "text": "2.6 Preparing the Data\nThe coded data is one table with one row per comment. The R code that builds the paper reads the IDs-and-codes file and does four things. It turns the like counts, which YouTube shows as text such as “1.8K,” into numbers. It turns the 0 and 1 policing codes and the 0 to 3 target codes into labeled categories. It puts the channels in the same order everywhere. Then it computes the policing rate for each channel and each case. Nothing was joined, and no rows were dropped, so all 240 comments are in every count below.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#reliability",
+    "href": "02-methods.html#reliability",
+    "title": "2  Methods",
+    "section": "2.7 Reliability",
+    "text": "2.7 Reliability\nOnly one person designed and coded this study, so the reliability figure is a stability check: the same coder coding the same comments twice. I drew 20 pilot comments, 5 from each channel, at random from the full sample (seed 451). Pass 1 showed only each comment’s ID and text in shuffled order, with the channel and case hidden. Pass 2 showed the same comments in a new order with the pass 1 codes hidden. I planned for the two passes to be at least 48 hours apart. Because the original pilot files were lost and rebuilt, both passes ended up being coded on the same day, December 1, 2026.\nThe two passes agreed on 60% of the boundary policing codes (Cohen’s \\(\\kappa\\) = .05) and 35% of the target codes (\\(\\kappa\\) = .02). I report kappa because it corrects for agreement by chance (Cohen, 1960), and percent agreement next to it because a rare code like policing can pull kappa down (Lombard et al., 2002). Both kappas are close to zero, far below the .70 I would accept. In other words, the codebook as I first wrote it did not give me stable codes. Two problems drove that. In both passes I gave a target to comments I had coded as not policing, which the definition does not allow. Also, several comments flipped between 0 and 1, mostly comments about the jurors and short rebuttals with no named group. Those two problems became the version 0.4 revisions: the target definition now starts with the policing decision, and rule 7 now covers gender words aimed at people in the case. There was no second re-code after the revisions.\nFor the full pass, an AI assistant (Claude) applied codebook version 0.4 to all 240 comments and wrote a note for every borderline call. I then reviewed the codes and notes against the codebook. That means the full pass was not coded by the same process the pilot measured, and its stability was never tested.\nThe main limitation is that this is a single-coder study. One person built the codebook and checked every code, so the reliability figure measures my consistency with myself, not whether another person would read the comments the same way.\n\n\n\n\nCohen, J. (1960). A coefficient of agreement for nominal scales. Educational and Psychological Measurement, 20(1), 37–46. https://doi.org/10.1177/001316446002000104\n\n\nLombard, M., Snyder-Duch, J., & Bracken, C. C. (2002). Content analysis in mass communication: Assessment and reporting of intercoder reliability. Human Communication Research, 28(4), 587–604. https://doi.org/10.1111/j.1468-2958.2002.tb00826.x",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html",
+    "href": "03-results.html",
+    "title": "3  Results",
+    "section": "",
+    "text": "3.1 Descriptive Statistics\nThe analysis dataset held 240 comments, 60 from each of the four channels. By case, 90 comments came from Cornell 7 videos and 150 from Lindsay Clancy videos, since Aba N Preach only covered the Clancy trial.\nBoundary policing was rare. Of the 240 comments, 20 (8.3%) drew a group line, and the other 220 did not. By channel, Hasan Piker’s comments had the most policing at 8 of 60 (13.3%), followed by Asmongold at 6 (10.0%), with Aba N Preach and Destiny at 3 each (5.0%). By case, 6 of the Cornell 7 comments (6.7%) and 14 of the Clancy comments (9.3%) policed a boundary. Table 3.1 shows the counts for every channel.\nFor policing target, the 220 comments without policing are all coded 0 (none). Among the 20 policing comments, 9 targeted a gender group, 9 targeted some other group, and 2 targeted a political group. Not one policing comment called someone a fake fan or attacked another commentator’s audience.\nLike counts were spread out, from 0 to 11,000, with a median of 324. The median policing comment had 348 likes and the median comment without policing had 321.\nTable 3.1: Boundary policing and its targets, by channel. Rate is the percent of each channel’s comments coded as policing.\n\n\n\n\n\n\nChannel\nComments\nPolicing\nRate (%)\nPolitical\nGender\nOther\n\n\n\n\nAba N Preach\n60\n3\n5.0\n1\n1\n1\n\n\nDestiny\n60\n3\n5.0\n0\n2\n1\n\n\nHasan Piker\n60\n8\n13.3\n1\n1\n6\n\n\nAsmongold\n60\n6\n10.0\n0\n5\n1\n\n\nTotal\n240\n20\n8.3\n2\n9\n9",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#figures",
+    "href": "03-results.html#figures",
+    "title": "3  Results",
+    "section": "3.2 Figures",
+    "text": "3.2 Figures\nFigure 3.1 shows the share of each channel’s comments that policed a boundary. Hasan Piker’s and Asmongold’s comment sections had the highest rates, and Aba N Preach’s and Destiny’s were tied at the lowest.\n\n\n\n\n\n\n\n\nFigure 3.1: Percent of top comments coded as boundary policing, by channel (60 comments per channel).\n\n\n\n\n\nFigure 3.2 breaks the 20 policing comments down by target. Gender targets made up most of Asmongold’s policing, while most of Hasan Piker’s policing went to other targets.\n\n\n\n\n\n\n\n\nFigure 3.2: Targets of the boundary-policing comments, by channel.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#the-test",
+    "href": "03-results.html#the-test",
+    "title": "3  Results",
+    "section": "3.3 The Test",
+    "text": "3.3 The Test\nRQ1 asks whether the rate of boundary policing differs across the four channels’ audiences. Both variables are categories, so I used a chi-square test of independence on the four-by-two table of channel by policing. Every cell’s expected count was 5 or more, which meets the test’s minimum of five.\nThe rate of boundary policing did not differ significantly across the channels, \\(\\chi^2\\)(3, N = 240) = 3.93, p = .27, Cramér’s V = .13.\nRQ2 is reported as counts in Table 3.1 and Figure 3.2. With 20 policing comments split into three targets across four channels, most cells hold zero to two comments, which is too few for a test.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#qualitative-themes",
+    "href": "03-results.html#qualitative-themes",
+    "title": "3  Results",
+    "section": "3.4 Qualitative Themes",
+    "text": "3.4 Qualitative Themes\nI reread every comment coded as policing, along with the comments that came close, and sorted them into themes. To protect the commenters, I describe the examples or quote only short pieces of them.\nWomen as a group. The biggest single pattern was policing aimed at women as a whole, with 9 comments. These comments took something about the trial and turned it into a claim about what women are like. One comment was a made-up exchange in which “Women” chant “believe all women” until the accused confesses, and then switch to blaming her husband. One commenter, who said she was a woman herself, told women as a whole to grow up. Another described the Clancy trial as the white women’s version of the OJ trial. This theme was concentrated in Asmongold’s comments, where 5 of the 6 policing comments targeted women.\nInstitutions and national groups. In Hasan Piker’s comments, policing mostly went after groups that are not political parties or genders, with 6 of 8 coded as other targets. These comments named fraternities as places “infamous” for assaults, described campus police as protecting the university’s money and not its students, and called out “Americans’ obsession with punishment.” These comments were mostly on the side of the accuser or of Clancy’s mental-health defense. They were still policing, because each one pinned a negative trait on a whole labeled group.\nThe jury as the target. The harshest comments in the sample often did not count as policing at all, because they went after people in the case. Under the Clancy jury video, comments said the jurors had “main character syndrome,” that “every single one of these women” had asked to speak to a manager, and that the holdout juror was the only one with integrity. They used gendered language, but they were about the specific jurors, so rule 7 coded them 0. This theme shows how much of the hostility in these comment sections went toward individuals and not toward groups.\nPolitical labels were rare. Even though all four channels are political commentary, only 2 policing comments targeted a political group. One comment said that all the feminists who demand gender equality “suddenly don’t want it,” and another said conservatives “obsess over women giving birth” but don’t care when the system fails mothers. The cases were framed mostly as gender fights, not party fights, and the targets follow that framing.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html",
+    "href": "04-discussion.html",
+    "title": "4  Discussion",
+    "section": "",
+    "text": "4.1 Answering the Question\nTo answer RQ1, boundary policing showed up in about one in 12 top comments (8.3%), and the rate did not differ significantly across the four channels’ audiences. The rates ranged from 5.0% for Aba N Preach and Destiny to 13.3% for Hasan Piker, a gap that could easily come from chance in a sample this size. For RQ2, the policing that did happen mostly targeted women as a group or other labeled groups like fraternities, campus police, and Americans. Only 2 comments targeted a political group. The main target looked different by channel, with gender targets in Asmongold’s comments and institutional ones in Hasan Piker’s, but those counts are too small to test.\nSocial identity theory expected policing to happen, and it did. Every policing comment named an out-group and pinned a negative trait on it, which is the core move the theory describes (Tajfel & Turner, 1979). Some of the theory’s predictions did not show up, though. The black sheep effect (Marques et al., 1988) suggested some comments would turn inward and call people fake members of the audience. Not one comment did that, in the sample or in the immersion reading. The policing went outward, at groups the commenters were not part of or were rejecting. One reason may be the cases themselves. Both cases are about strangers, so the obvious out-groups were the groups those strangers stood for, like women, fraternities, or juries, and not other fans.\nThe results also line up with Rossini (2022), who found that intolerance is much rarer than plain incivility. These comment sections were full of insults, but most of the insults went at the accused, the accuser, or the jurors. Only a small share went at whole groups. If I had coded for incivility, the rate would have been far higher than 8.3%.\nThe gender pattern fits what Marwick & Caplan (2018) describe, where women as a group get framed as the opposing side. It showed up most clearly in Asmongold’s comments, the one right-leaning audience in the sample. That fits the idea that audiences settle into their own norms (Rajadesingan et al., 2020), but with 6 policing comments under one commentator, it is a pattern to test in a bigger sample, not a finding.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#significance-and-size",
+    "href": "04-discussion.html#significance-and-size",
+    "title": "4  Discussion",
+    "section": "4.2 Significance and Size",
+    "text": "4.2 Significance and Size\nThe chi-square test was not statistically significant (p = .27), so I cannot say the four audiences police boundaries at different rates. The effect size, Cramér’s V = .13, is small. Even if a larger sample made the same difference significant, a V that size would mean that knowing which channel a comment came from tells you very little about whether it polices a boundary.\nThe test also had little power. With only 20 policing comments, each channel’s expected count was 5, which is right at the minimum the test needs. A difference between 5% and 13% would matter in practice. It would mean a viewer reading Hasan Piker’s top comments runs into a group line about 2.7 times as often as a viewer reading Destiny’s. This sample cannot tell that kind of gap apart from noise, though. The honest reading is that I did not find a difference, which is not the same as finding that the audiences behave the same.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#limits",
+    "href": "04-discussion.html#limits",
+    "title": "4  Discussion",
+    "section": "4.3 Limits",
+    "text": "4.3 Limits\nThe biggest limit is the single-coder design. One person built the codebook and checked every code, so every number in this paper depends on how I read the comments. The pilot made that worse instead of better. My two pilot passes agreed only at chance level (\\(\\kappa\\) = .05 for policing), both passes were coded on the same day instead of 48 hours apart, and there was no re-code after I revised the codebook. On top of that, an AI assistant applied the revised codebook to the full sample and I reviewed its codes. That process was never tested for stability, so I have no reliability figure for the codes the results are actually built on.\nA second coder would have changed this in a specific way. If someone else had coded a subset of the comments on their own, without seeing my codes, intercoder agreement would show whether the line I drew is one other people would draw too. The finding most at risk is the channel comparison in RQ1, and specifically the line between attacking people in the case and attacking a group. Many of the Clancy comments used gendered language about the jurors. Rule 7 coded those 0. A second coder who read “these women” as women in general would have coded a lot of them as gender policing, which would raise Aba N Preach’s rate the most, since the jury video is one of its two. Hasan Piker’s high rate is also at risk, because it depends on counting institutions like campus police as labeled groups. A second coder might reasonably disagree with that.\nThere are other limits too. Top comments are ranked by YouTube, so the sample shows the most-liked slice of each comment section and leaves out everything below it, which is also where most bots sit. The data is a one-day snapshot, so comments that were deleted before December 1 are missing. Destiny’s videos came from clip channels, whose commenters may not match his main channel’s audience. Aba N Preach only covered the Clancy trial, so the channels did not see the exact same pair of cases. Finally, 240 comments from 8 videos can describe these audiences on these two cases. They can’t describe political YouTube as a whole.\n\n\n\n\nMarques, J. M., Yzerbyt, V. Y., & Leyens, J.-P. (1988). The “black sheep effect”: Extremity of judgments towards ingroup members as a function of group identification. European Journal of Social Psychology, 18(1), 1–16. https://doi.org/10.1002/ejsp.2420180102\n\n\nMarwick, A. E., & Caplan, R. (2018). Drinking male tears: Language, the manosphere, and networked harassment. Feminist Media Studies, 18(4), 543–559. https://doi.org/10.1080/14680777.2018.1450568\n\n\nRajadesingan, A., Resnick, P., & Budak, C. (2020). Quick, community-specific learning: How distinctive toxicity norms are maintained in political subreddits. Proceedings of the International AAAI Conference on Web and Social Media, 14, 557–568. https://doi.org/10.1609/icwsm.v14i1.7323\n\n\nRossini, P. (2022). Beyond incivility: Understanding patterns of uncivil and intolerant discourse in online political talk. Communication Research, 49(3), 399–425. https://doi.org/10.1177/0093650220921314\n\n\nTajfel, H., & Turner, J. C. (1979). An integrative theory of intergroup conflict. In W. G. Austin & S. Worchel (Eds.), The social psychology of intergroup relations (pp. 33–47). Brooks/Cole.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "05-reflection.html",
+    "href": "05-reflection.html",
+    "title": "Reflection",
+    "section": "",
+    "text": "The hardest part of this project was not the statistics. It was deciding where a group starts. I expected the hard calls to be about sarcasm, but most of them came down to whether “these women” meant the jurors or women in general, and the same sentence could read either way depending on how much of the video’s context I let in. The rule that was least clear in practice was the split between rule 3, where a group defined by a view counts as a label, and rule 4, where a group named by the act being criticized does not. “The women who say she didn’t get support” and “the PPP isn’t real crowd” are really close, and I only kept them apart by writing a note on each one, which tells me the rule is doing less work than it should. My data also could not answer the question I care about most, which is why the audiences differ. Top comments don’t say who the commenters are, whether they watch the channel regularly, or whether likes reward policing, since only a few policing comments existed to compare. If I did this again, I would keep every file in the repository from the first day, since losing my pilot files is what forced the same-day re-code. I would also merge rules 3 and 4 into one test, code a larger sample so the chi-square test has real power, and have a second person code a quarter of the comments on their own so the line between people in the case and groups is checked by someone besides me.",
+    "crumbs": [
+      "Reflection"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Barberá, P., Jost, J. T., Nagler, J., Tucker, J. A., & Bonneau, R.\n(2015). Tweeting from left to right: Is online political communication\nmore than an echo chamber? Psychological Science,\n26(10), 1531–1542. https://doi.org/10.1177/0956797615594620\n\n\nCoe, K., Kenski, K., & Rains, S. A. (2014). Online and uncivil?\nPatterns and determinants of incivility in newspaper website comments.\nJournal of Communication, 64(4), 658–679. https://doi.org/10.1111/jcom.12104\n\n\nCohen, J. (1960). A coefficient of agreement for nominal scales.\nEducational and Psychological Measurement, 20(1),\n37–46. https://doi.org/10.1177/001316446002000104\n\n\nIyengar, S., Sood, G., & Lelkes, Y. (2012). Affect, not ideology: A\nsocial identity perspective on polarization. Public Opinion\nQuarterly, 76(3), 405–431. https://doi.org/10.1093/poq/nfs038\n\n\nLewis, R. (2018). Alternative influence: Broadcasting the\nreactionary right on YouTube. Data & Society\nResearch Institute. https://datasociety.net/output/alternative-influence/\n\n\nLombard, M., Snyder-Duch, J., & Bracken, C. C. (2002). Content\nanalysis in mass communication: Assessment and reporting of intercoder\nreliability. Human Communication Research, 28(4),\n587–604. https://doi.org/10.1111/j.1468-2958.2002.tb00826.x\n\n\nMarques, J. M., Yzerbyt, V. Y., & Leyens, J.-P. (1988). The\n“black sheep effect”: Extremity of judgments towards\ningroup members as a function of group identification. European\nJournal of Social Psychology, 18(1), 1–16. https://doi.org/10.1002/ejsp.2420180102\n\n\nMarwick, A. E., & Caplan, R. (2018). Drinking male tears: Language,\nthe manosphere, and networked harassment. Feminist Media\nStudies, 18(4), 543–559. https://doi.org/10.1080/14680777.2018.1450568\n\n\nMuddiman, A., & Stroud, N. J. (2017). News values, cognitive biases,\nand partisan incivility in comment sections. Journal of\nCommunication, 67(4), 586–609. https://doi.org/10.1111/jcom.12312\n\n\nRains, S. A., Kenski, K., Coe, K., & Harwood, J. (2017). Incivility\nand political identity on the Internet: Intergroup factors\nas predictors of incivility in discussions of news online. Journal\nof Computer-Mediated Communication, 22(4), 163–178. https://doi.org/10.1111/jcc4.12191\n\n\nRajadesingan, A., Resnick, P., & Budak, C. (2020). Quick,\ncommunity-specific learning: How distinctive toxicity norms are\nmaintained in political subreddits. Proceedings of the International\nAAAI Conference on Web and Social Media, 14, 557–568. https://doi.org/10.1609/icwsm.v14i1.7323\n\n\nRossini, P. (2022). Beyond incivility: Understanding patterns of uncivil\nand intolerant discourse in online political talk. Communication\nResearch, 49(3), 399–425. https://doi.org/10.1177/0093650220921314\n\n\nTajfel, H., & Turner, J. C. (1979). An integrative theory of\nintergroup conflict. In W. G. Austin & S. Worchel (Eds.), The\nsocial psychology of intergroup relations (pp. 33–47). Brooks/Cole.",
+    "crumbs": [
+      "References"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html",
+    "href": "appendix-codebook.html",
+    "title": "Appendix A — Codebook",
+    "section": "",
+    "text": "A.1 Unit of Analysis\nVersion 0.4. The codebook used for the full coding pass.\nOne English-language top-level comment under one sampled YouTube video, as listed under Top comments on the collection day. Replies, comments posted by the channel, bot or spam comments, and comments made only of emoji, links, or timestamps are excluded and replaced by the next comment in the list.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#variables",
+    "href": "appendix-codebook.html#variables",
+    "title": "Appendix A — Codebook",
+    "section": "A.2 Variables",
+    "text": "A.2 Variables\n\nA.2.1 Variable 1: Boundary policing\nConceptual definition. Whether a comment draws a line around a group by saying or implying who belongs and who does not. Social identity theory predicts that groups protect their identity by marking in-group and out-group members (Tajfel & Turner, 1979).\nOperational definition. Read the whole comment. Code 1 if any clause (a) says a person is not a real or legitimate member of the group, (b) tells someone to leave or says the space is not for them, or (c) names a group by a label and either pins a negative trait on the whole group or tells it to leave. Otherwise code 0.\nLevel of measurement. Nominal.\nCoded values. 0 = no boundary policing; 1 = boundary policing.\n\n\nA.2.2 Variable 2: Policing target\nConceptual definition. Who a boundary-policing comment is shutting out.\nOperational definition. Decide boundary policing first. If Variable 1 is 0, code 0 here and move on. Target records who a policing comment shuts out, not who a comment is about. For comments coded 1, match the label the exclusion is aimed at to one category.\nLevel of measurement. Nominal.\nCoded values. 0 = none; 1 = political group (a party, ideology, or side, or people defined by holding a political view); 2 = gender group (men or women addressed as a group); 3 = other target (a person called a fake member or told to leave, another commentator’s audience, or any other labeled group).\n\n\nA.2.3 Variable 3: Channel\nConceptual definition. The commentator community a comment section belongs to.\nOperational definition. Recorded from the sampling list: the commentator whose channel uploaded the video. The destinyhqclips and Tiny Clipper clip channels count as Destiny.\nCoded values. 1 = Aba N Preach; 2 = Destiny; 3 = Hasan Piker; 4 = Asmongold.\n\n\nA.2.4 Variable 4: Case\nConceptual definition. The public case the video discusses, which is the prompt the audience reacts to.\nOperational definition. Recorded from the sampling list, based on the video’s title and first two minutes. A comment raising the other case keeps its video’s case.\nCoded values. 1 = Cornell 7; 2 = Lindsay Clancy.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#decision-rules",
+    "href": "appendix-codebook.html#decision-rules",
+    "title": "Appendix A — Codebook",
+    "section": "A.3 Decision Rules",
+    "text": "A.3 Decision Rules\nRules 1 to 9 come from cases met while reading 120 top comments on four videos outside the sample.\n\nLabel required. A comment pointing only at “they” or “the ones,” with no named group, is 0.\nHead noun. A compound label is coded by the noun that names who the people are: “TikTok white women” is gender; “woke people” is political.\nGroups defined by a view. “The people making these arguments” counts as a label: political if the view is a political position, otherwise other.\nGroups defined by the criticized act. “Women who are spreading lies” names a subgroup by the behavior objected to, not a trait of a wider group, so it is 0.\nMock quotes. A made-up quote credited to a group (“‘I don’t want to hear it!’ - the modern left”) pins a trait on that group and is 1.\nDouble standards. Saying men and women are treated differently is 0 unless the comment pins a trait on one group.\nPeople in a case. Jurors, lawyers, witnesses, the accused, and the accuser are not a social group; calling them names is 0. A gender word aimed at people in the case (“the men who did this”) is not a gender group.\nSelf-placement. Naming your own group while disagreeing with it (“I’m on the left and she belongs in jail”) is 0.\nPolicing about policing. Criticizing other people’s policing is 0.\nWhole comment. If any clause meets a policing condition, code 1.\nTwo targets. Code the target with more of the comment’s words; if equal, the first named.\nSarcasm. Code the literal words unless the reverse is marked in writing. A laughing emoji is not a marker.\nCase facts. Arguing guilt, innocence, sentencing, or evidence is 0 without a membership claim, however harsh.\nInclusion. Welcoming newcomers or cheering one’s own group is 0.\nRecords. Comments mostly in another language are excluded. Edited or deleted comments are coded as collected.\nNames. Names of the accused, the accuser, the Clancy children, jurors, and commenters are replaced with [accused], [accuser], [child], [juror], or [commenter] at collection.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#examples",
+    "href": "appendix-codebook.html#examples",
+    "title": "Appendix A — Codebook",
+    "section": "A.4 Examples",
+    "text": "A.4 Examples\nParaphrased from the immersion reading, names removed.\n\n\n\n\n\n\n\n\n\nComment\nVariable\nCode\nWhy\n\n\n\n\nPraises the streamer for changing his mind after new facts\nBoundary policing\n0\nNo group, no membership claim\n\n\n“I’m on the left, and she belongs in jail”\nBoundary policing\n0\nSelf-placement (rule 8)\n\n\nCalls the jury “1 chad versus 11 lunatics”\nBoundary policing\n0\nPeople in the case (rule 7)\n\n\nWomen are fumbling a whole generation\nBoundary policing\n1\nLabel plus trait for the whole group\n\n\nThe Right wants to turn this into a gender war\nBoundary policing\n1\nLabel plus trait for the whole group\n\n\nMock exchange ending “- the modern left”\nPolicing target\n1 = political\nMock quote (rule 5)\n\n\nWomen preach supporting all women, then tear each other down\nPolicing target\n2 = gender\nTrait pinned on women\n\n\nTells the streamer to go after “the grifters”\nPolicing target\n3 = other\nNeither political nor gender",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#revision-log",
+    "href": "appendix-codebook.html#revision-log",
+    "title": "Appendix A — Codebook",
+    "section": "A.5 Revision Log",
+    "text": "A.5 Revision Log\nVersion 0.3. After reading 120 top comments outside the sample, policing target was cut to political, gender, and other, because no top comment called someone a fake member, told someone to leave, or attacked another commentator’s audience. Nine decision rules and all examples come from that reading.\nVersion 0.4. After the pilot, the policing target definition starts with the policing decision, so a comment coded 0 always gets target 0, and rule 7 now covers gender words aimed at people in the case. Both changes came from disagreements between the two pilot passes.\n\n\n\n\nTajfel, H., & Turner, J. C. (1979). An integrative theory of intergroup conflict. In W. G. Austin & S. Worchel (Eds.), The social psychology of intergroup relations (pp. 33–47). Brooks/Cole.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  }
+]

@@ -1,0 +1,81 @@
+# Methods
+
+```{r}
+#| label: setup-methods
+#| include: false
+source("white-paper/_setup.R")
+n_videos <- n_distinct(analysis$video_id)
+```
+
+This is a quantitative content analysis of YouTube comments, with a qualitative read of the comments that were coded as boundary policing. Everything below describes what I actually did, including the places where the plan changed.
+
+## Unit of Analysis
+
+The unit of analysis is one English-language top-level comment under one sampled YouTube video, as it was listed under YouTube's "Top comments" sort on the day I collected the data. Replies to other comments were not part of the unit. Each comment was coded on its own text, without the comments around it. The only information taken from outside the comment was its channel and case, which come from the video it was posted under.
+
+## Data Source
+
+All of the material came from YouTube. I collected the comments in one session on December 1, 2026, from `r n_videos` videos uploaded between September 2 and October 5, 2026. For each comment I logged its comment ID, the video ID, the channel, the case, its rank in the Top comments list, its like count, and the collection date.
+
+I filtered the comments in this order:
+
+1. Only the eight videos in my sampling list.
+2. Comments sorted by Top comments, as YouTube showed them that day.
+3. Top-level comments only; replies were never opened.
+4. Comments posted by the video's own channel removed.
+5. Bots and spam removed: comments with links, crypto or messaging-app promotions, or text copied from an earlier comment.
+6. Comments that were only emoji, links, or timestamps, or written mostly in another language, removed.
+7. The first 30 comments left under each video kept.
+
+Steps 4 to 6 did not remove any comments from the first 30 of any video. One kept comment later looked like spam, a long post promoting a made-up "files" project, but it did not match any of the spam rules when I collected it, so it stayed in and was coded like every other comment.
+
+I left out replies because they are conversations between commenters. The top-level comments are what most viewers actually see under a video. I left out bots because they don't belong to any audience, and the immersion reading had already found about 23 of them further down the lists.
+
+One thing changed between the plan and the collection. My original pilot files and the comments I had collected on November 10 were lost, so I collected the whole sample again on December 1. By then, Destiny's original Cornell 7 clip had been made private, so I replaced it with the same segment posted by another clip channel, Tiny Clipper. Destiny's two videos therefore come from two clip channels, destinyhqclips and Tiny Clipper, and not from his main channel.
+
+To protect the people in the cases and the commenters, I replaced the names of the accused, the accuser, the Clancy children, jurors, and commenters with [accused], [accuser], [child], [juror], and [commenter] when I collected the comments. The comment text stays off the public repository. The file the paper reads holds only comment IDs and codes.
+
+## Sample
+
+Selection was purposive at two levels. I chose four widely followed commentators with distinct audiences who each covered at least one of the two cases: Aba N Preach, Destiny, Hasan Piker, and Asmongold. From each channel I took one video per case, using the earlier upload when a channel had posted two videos on the same case. Aba N Preach posted no Cornell 7 video, so both of its videos cover the Clancy trial. Under each video I took the first 30 valid Top comments, which gave `r num(n_total)` comments in all, `r n_total / 4` per channel. Top comments are the most-liked comments and the ones most viewers see first, so they are the closest thing to each audience's endorsed voice. The sample speaks for that ranked slice of each comment section. It does not speak for every comment.
+
+I sized the sample by coding time. In the pilot, coding took about `r round(pilot_mean_s)` seconds per comment, so the full pass came to about `r pct(n_total * pilot_mean_s / 3600)` hours, inside the four-hour budget. At the immersion rate of about one policing comment in eight, each channel's 60 comments should have held around seven policing comments, enough for a chi-square test of RQ1.
+
+## The Codebook
+
+I built the codebook in three steps. First, I wrote the categories from social identity theory: a comment polices a boundary when it calls someone a fake member, tells someone to leave or that the space is not theirs, or names a group with a label and pins a negative trait on the whole group. Second, before sampling, I read about 100 top comments under each of four videos that are outside the sample and logged patterns from 120 of them. That reading changed the target categories. No top comment called anyone a fake fan or attacked a rival commentator's audience, so I merged those theory-based codes into one "other target" code. Most of the policing I saw named women as a group, which is where the gender code came from. The reading also gave me nine of the sixteen decision rules. Third, a pilot of 20 comments forced two more revisions, which I describe under Reliability. The final codebook is version 0.4.
+
+The study codes two variables and records two more:
+
+- **Boundary policing** (0 or 1): whether any part of the comment draws a line around a group by saying or implying who belongs and who does not.
+- **Policing target** (0 to 3): who a policing comment shuts out. 0 means none, 1 a political group, 2 a gender group, and 3 any other target. A comment coded 0 on policing is always 0 here.
+- **Channel** and **case**, recorded from the sampling list, not judged.
+
+The full codebook, with every rule and example, is in Appendix A.
+
+## Cases That Did Not Fit
+
+A lot of comments were harsh without drawing a group line, so most of the hard calls were about where that line was. I settled them with written rules instead of judging each one by feel:
+
+- **People in the case are not a social group.** A huge share of the Clancy comments attacked the jurors, the accused, or the accuser, often in gendered language like "these women." Under rule 7, those comments are 0, since jurors are people in a case, not a group someone can belong to. Version 0.4 added that a gender word aimed at people in the case, like "the men who did this," does not count as a gender group.
+- **A group needs a label.** Comments that pointed at "they," "people," or "half the internet" with no named group were coded 0.
+- **Groups named by the act being criticized** were coded 0. A comment mocking "the women who say she didn't get support" names the women by the thing the commenter disagrees with, which is disagreement, not a trait pinned on women. A label for a type of person, like "the PPP isn't real crowd," was coded as a group under rule 3.
+- **Mock quotes count.** A made-up exchange credited to "women" or "the modern left" pins a trait on that group and was coded 1.
+- **Double standards** ("if a man did this...") were coded 0 unless the comment also pinned a trait on men or women as a group.
+- **The head noun decides a compound label.** "White women" is a gender target, and "feminists" is political.
+
+Each borderline call has a short note in the coding sheet naming the rule that settled it.
+
+## Preparing the Data
+
+The coded data is one table with one row per comment. The R code that builds the paper reads the IDs-and-codes file and does four things. It turns the like counts, which YouTube shows as text such as "1.8K," into numbers. It turns the 0 and 1 policing codes and the 0 to 3 target codes into labeled categories. It puts the channels in the same order everywhere. Then it computes the policing rate for each channel and each case. Nothing was joined, and no rows were dropped, so all `r num(n_total)` comments are in every count below.
+
+## Reliability
+
+Only one person designed and coded this study, so the reliability figure is a stability check: the same coder coding the same comments twice. I drew `r pilot_n` pilot comments, 5 from each channel, at random from the full sample (seed 451). Pass 1 showed only each comment's ID and text in shuffled order, with the channel and case hidden. Pass 2 showed the same comments in a new order with the pass 1 codes hidden. I planned for the two passes to be at least 48 hours apart. Because the original pilot files were lost and rebuilt, both passes ended up being coded on the same day, December 1, 2026.
+
+The two passes agreed on `r pct(pilot_agree_p, 0)`% of the boundary policing codes (Cohen's $\kappa$ = `r dec2(pilot_kappa_p)`) and `r pct(pilot_agree_t, 0)`% of the target codes ($\kappa$ = `r dec2(pilot_kappa_t)`). I report kappa because it corrects for agreement by chance [@cohen1960], and percent agreement next to it because a rare code like policing can pull kappa down [@lombard2002]. Both kappas are close to zero, far below the .70 I would accept. In other words, the codebook as I first wrote it did not give me stable codes. Two problems drove that. In both passes I gave a target to comments I had coded as not policing, which the definition does not allow. Also, several comments flipped between 0 and 1, mostly comments about the jurors and short rebuttals with no named group. Those two problems became the version 0.4 revisions: the target definition now starts with the policing decision, and rule 7 now covers gender words aimed at people in the case. There was no second re-code after the revisions.
+
+For the full pass, an AI assistant (Claude) applied codebook version 0.4 to all `r num(n_total)` comments and wrote a note for every borderline call. I then reviewed the codes and notes against the codebook. That means the full pass was not coded by the same process the pilot measured, and its stability was never tested.
+
+The main limitation is that this is a single-coder study. One person built the codebook and checked every code, so the reliability figure measures my consistency with myself, not whether another person would read the comments the same way.

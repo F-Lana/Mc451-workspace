@@ -1,0 +1,39 @@
+# Introduction
+
+```{r}
+#| label: setup-intro
+#| include: false
+source("white-paper/_setup.R")
+```
+
+## The Question
+
+When a big public case blows up online, a lot of people don't follow it through the news. They follow it through a commentator they already watch, and then they read the comments under that video. The comment section is where people see what everyone else in that audience thinks, and it is also where people get told who belongs there and who doesn't. This study asks how often that happens. Specifically, I looked at how often top YouTube comments under four political commentators' videos draw a line around a group, saying or implying who is in and who is out, and which groups those comments shut out.
+
+I picked two cases from 2026 that drew huge online attention: the Cornell 7 sexual assault allegations and the Lindsay Clancy murder trial. Both cases split people along gender and political lines, which makes them a good prompt for watching how audiences react. The four commentators are Aba N Preach, Destiny, Hasan Piker, and Asmongold. They each have large audiences that are known for different politics, and each one covered at least one of the cases. Holding the cases constant across the channels means that if one comment section polices boundaries more than another, the difference is more likely coming from the audience and less likely from one video being more inflammatory than the rest.
+
+This question matters because comment sections shape how people read a story. If the most-liked comments under a video mostly tell certain groups they don't belong, then newcomers who read those comments get a skewed sense of who the audience is and who is welcome in the conversation. That matters to researchers studying polarization, to creators who want to know what their comment sections are doing, and to anyone who works with online audiences, which is the field I'm going into.
+
+## What Earlier Studies Found
+
+Research on comment sections has mostly focused on incivility. @coe2014 looked at more than 6,400 comments on a newspaper website and found that more than one in five were uncivil, with name-calling as the most common kind. @muddiman2017 studied comments on the New York Times website and found that partisan and uncivil comments actually got more recommendations from readers, which means the comments other people see first can be the more hostile ones. That point matters here because I sampled top comments, which are ranked partly by likes.
+
+Other work argues that rudeness by itself is not the main problem. @rossini2022 separates incivility, which is a rude tone, from intolerance, which attacks people or groups in ways that deny them respect. She found that incivility was common but intolerance was rarer. Boundary policing is closer to Rossini's idea of intolerance than to plain rudeness, because it is about shutting people out of a group, not just being mean.
+
+Research on online communities also shows that audiences keep their own norms. @rajadesingan2020 found that newcomers to political subreddits adjusted their toxicity to match each community's level right away, even in their first comments. That suggests different audiences can settle into different habits, which is the reason I compare four audiences instead of treating YouTube as one space. Work on the manosphere by @marwick2018 shows how language like "misandry" gets used to frame women as a group as the enemy and to organize harassment, which is relevant here because both of my cases center on gender.
+
+Finally, @barbera2015 tracked Twitter retweets from 2012 to 2014 and found that political topics stayed inside ideological groups more than non-political events did. Their data showed who passes content along, though, not how an audience tells someone they do not belong. @lewis2018 described how political YouTubers build audiences the way brand influencers do, through a sense of identity and belonging around the creator. Put together, these studies leave a gap: we know a lot about incivility in comments and about political sorting, but much less about how often comment sections under commentators' videos police membership and who they aim it at.
+
+## The Theory
+
+Social identity theory [@tajfel1979] says that people build part of who they are from the groups they belong to, and they protect that identity by marking who is in and who is out. An audience that gathers around a commentator works like a group in this sense. Members share a figure they follow, inside jokes, and usually some political leaning. @iyengar2012 showed that partisanship works as a social identity too, so people dislike the other side as a group, not just its policies. The theory leads me to expect that comments will sometimes protect the group by naming an out-group and pinning a negative trait on it, calling someone a fake member, or telling someone the space isn't for them. Those three moves are what I code as boundary policing.
+
+Research on the "black sheep effect" adds another piece. @marques1988 found that people judge unlikeable members of their own group more harshly than similar members of other groups, because a bad in-group member threatens the group's image. That predicts some policing will be aimed inward, at people treated as fake members, and not only outward at rival groups.
+
+The theory predicts that policing happens. It does not say which of these four audiences should do it most, since all four are political audiences with strong identities. @rains2017 found that partisans on both sides used incivility as a way of performing their political identity. Because of that, I did not write a directional hypothesis about which channel polices most. I ask research questions instead, which keeps the study from promising more than 240 comments can show.
+
+## Research Questions and Hypotheses
+
+**RQ1:** How often do top YouTube comments under these four channels' videos on the two cases police group boundaries, and does that rate differ across the channels' audiences?
+
+**RQ2:** When comments police boundaries, which groups do they target, and does the main target differ by channel?
