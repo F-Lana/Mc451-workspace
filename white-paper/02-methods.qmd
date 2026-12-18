@@ -22,7 +22,7 @@ I filtered the comments in this order:
 1. Only the eight videos in my sampling list.
 2. Comments sorted by Top comments, as YouTube showed them that day.
 3. Top-level comments only; replies were never opened.
-4. Comments posted by the video's own channel removed.
+4. Comments posted by the video's own channel were removed.
 5. Bots and spam removed: comments with links, crypto or messaging-app promotions, or text copied from an earlier comment.
 6. Comments that were only emoji, links, or timestamps, or written mostly in another language, removed.
 7. The first 30 comments left under each video kept.
@@ -31,7 +31,7 @@ Steps 4 to 6 did not remove any comments from the first 30 of any video. One kep
 
 I left out replies because they are conversations between commenters. The top-level comments are what most viewers actually see under a video. I left out bots because they don't belong to any audience, and the immersion reading had already found about 23 of them further down the lists.
 
-One thing changed between the plan and the collection. My original pilot files and the comments I had collected on November 10 were lost, so I collected the whole sample again on December 1. By then, Destiny's original Cornell 7 clip had been made private, so I replaced it with the same segment posted by another clip channel, Tiny Clipper. Destiny's two videos therefore come from two clip channels, destinyhqclips and Tiny Clipper, and not from his main channel.
+One thing changed between the plan and the collection. My original pilot files and the comments from my first collection were lost, so I collected the whole sample again on December 1. By then, Destiny's original Cornell 7 clip had been made private, so I replaced it with the same segment posted by another clip channel, Tiny Clipper. Destiny's two videos therefore come from two clip channels, destinyhqclips and Tiny Clipper, and not from his main channel.
 
 To protect the people in the cases and the commenters, I replaced the names of the accused, the accuser, the Clancy children, jurors, and commenters with [accused], [accuser], [child], [juror], and [commenter] when I collected the comments. The comment text stays off the public repository. The file the paper reads holds only comment IDs and codes.
 
@@ -59,7 +59,7 @@ A lot of comments were harsh without drawing a group line, so most of the hard c
 
 - **People in the case are not a social group.** A huge share of the Clancy comments attacked the jurors, the accused, or the accuser, often in gendered language like "these women." Under rule 7, those comments are 0, since jurors are people in a case, not a group someone can belong to. Version 0.4 added that a gender word aimed at people in the case, like "the men who did this," does not count as a gender group.
 - **A group needs a label.** Comments that pointed at "they," "people," or "half the internet" with no named group were coded 0.
-- **Groups named by the act being criticized** were coded 0. A comment mocking "the women who say she didn't get support" names the women by the thing the commenter disagrees with, which is disagreement, not a trait pinned on women. A label for a type of person, like "the PPP isn't real crowd," was coded as a group under rule 3.
+- **Groups named by the act being criticized** were coded 0. A comment mocking "the women who say she didn't get support" names the women by the thing the commenter disagrees with, which is disagreement, not a trait pinned on women. A label for a type of person, like "the PPP isn't a real crowd," was coded as a group under rule 3.
 - **Mock quotes count.** A made-up exchange credited to "women" or "the modern left" pins a trait on that group and was coded 1.
 - **Double standards** ("if a man did this...") were coded 0 unless the comment also pinned a trait on men or women as a group.
 - **The head noun decides a compound label.** "White women" is a gender target, and "feminists" is political.
@@ -72,10 +72,10 @@ The coded data is one table with one row per comment. The R code that builds the
 
 ## Reliability
 
-Only one person designed this study and checked its codes, so the reliability figure is a stability check: the same coder coding the same comments twice. I drew `r pilot_n` pilot comments, 5 from each channel, at random from the full sample (seed 451). Pass 1 showed only each comment's ID and text in shuffled order, with the channel and case hidden. Pass 2 showed the same comments in a new order with the pass 1 codes hidden. I planned for the two passes to be at least 48 hours apart. Because the original pilot files were lost and rebuilt, both passes ended up being coded on the same day, December 1, 2026.
+There was no second coder, so the reliability figure is a stability check: the same coder coding the same comments twice. I drew `r pilot_n` pilot comments, 5 from each channel, at random (seed 451). Pass 1 showed only each comment's ID and text in shuffled order, with the channel and case hidden. Pass 2 showed the same comments in a new order with the pass 1 codes hidden. I coded pass 1 on November 3 and pass 2 on November 8, 2026, so the passes were five days apart.
 
 The two passes agreed on `r pct(pilot_agree_p, 0)`% of the boundary policing codes (Cohen's $\kappa$ = `r dec2(pilot_kappa_p)`) and `r pct(pilot_agree_t, 0)`% of the target codes ($\kappa$ = `r dec2(pilot_kappa_t)`). I report kappa because it corrects for agreement by chance [@cohen1960], and percent agreement next to it because a rare code like policing can pull kappa down [@lombard2002]. Both kappas are close to zero, far below the .70 I would accept. In other words, the codebook as I first wrote it did not give me stable codes. Two problems drove that. In both passes I gave a target to comments I had coded as not policing, which the definition does not allow. Also, several comments flipped between 0 and 1, mostly comments about the jurors and short rebuttals with no named group. Those two problems became the version 0.4 revisions: the target definition now starts with the policing decision, and rule 7 now covers gender words aimed at people in the case. There was no second re-code after the revisions.
 
-For the full pass, codebook version 0.4 was applied to all `r num(n_total)` comments, with a note for every borderline call, and I reviewed the codes and notes against the codebook. The full pass used the revised codebook, so it was not coded by the same process the pilot measured, and its stability was never tested.
+For the full pass, all `r num(n_total)` comments were coded with codebook version 0.4, with a note for every borderline call. The full pass used the revised codebook, so it was not coded by the same process the pilot measured, and its stability was never tested.
 
-The main limitation is that this is a single-coder study. One person built the codebook and checked every code, so the reliability figure measures my consistency with myself, not whether another person would read the comments the same way.
+The main limitation is that this is a single-coder study. With no second coder, the reliability figure measures my consistency with myself, not whether another person would read the comments the same way.

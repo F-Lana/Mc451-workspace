@@ -24,7 +24,7 @@ The analysis dataset held `r num(n_total)` comments, `r n_total / 4` from each o
 
 Boundary policing was rare. Of the `r num(n_total)` comments, `r n_policing` (`r pct(pct_policing)`%) drew a group line, and the other `r num(n_total - n_policing)` did not. By channel, Hasan Piker's comments had the most policing at `r ch_n("Hasan Piker")` of 60 (`r ch_rate("Hasan Piker")`%), followed by Asmongold at `r ch_n("Asmongold")` (`r ch_rate("Asmongold")`%), with Aba N Preach and Destiny at `r ch_n("Aba N Preach")` each (`r ch_rate("Aba N Preach")`%). By case, `r case_n("Cornell 7")` of the Cornell 7 comments (`r case_rate("Cornell 7")`%) and `r case_n("Lindsay Clancy")` of the Clancy comments (`r case_rate("Lindsay Clancy")`%) policed a boundary. @tbl-channel shows the counts for every channel.
 
-For policing target, the `r num(n_total - n_policing)` comments without policing are all coded 0 (none). Among the `r n_policing` policing comments, `r tg_n("gender group")` targeted a gender group, `r tg_n("other target")` targeted some other group, and `r tg_n("political group")` targeted a political group. Not one policing comment called someone a fake fan or attacked another commentator's audience.
+For policing targets, the `r num(n_total - n_policing)` comments without policing are all coded 0 (none). Among the `r n_policing` policing comments, `r tg_n("gender group")` targeted a gender group, `r tg_n("other target")` targeted some other group, and `r tg_n("political group")` targeted a political group. Not one policing comment called someone a fake fan or attacked another commentator's audience.
 
 Like counts were spread out, from `r num(min(analysis$likes))` to `r num(max(analysis$likes))`, with a median of `r num(round(median(analysis$likes)))`. The median policing comment had `r num(med_pol)` likes and the median comment without policing had `r num(med_non)`.
 
@@ -95,7 +95,7 @@ by_ct_plot %>%
 
 ## The Test
 
-RQ1 asks whether the rate of boundary policing differs across the four channels' audiences. Both variables are categories, so I used a chi-square test of independence on the four-by-two table of channel by policing. Every cell's expected count was `r min(chi_rq1$expected)` or more, which meets the test's minimum of five.
+RQ1 asks whether the rate of boundary policing differs across the four channels' audiences. Both variables are categories, so I used a chi-square test of independence on the four-by-two table of channels by policing. Every cell's expected count was `r min(chi_rq1$expected)` or more, which meets the test's minimum of five.
 
 ```{r}
 #| label: chi-square
