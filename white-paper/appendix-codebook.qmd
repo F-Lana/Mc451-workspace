@@ -79,9 +79,3 @@ Paraphrased from the immersion reading, names removed.
 | Mock exchange ending "- the modern left" | Policing target | 1 = political | Mock quote (rule 5) |
 | Women preach supporting all women, then tear each other down | Policing target | 2 = gender | Trait pinned on women |
 | Tells the streamer to go after "the grifters" | Policing target | 3 = other | Neither political nor gender |
-
-## Revision Log
-
-**Version 0.3.** After reading 120 top comments outside the sample, policing target was cut to political, gender, and other, because no top comment called someone a fake member, told someone to leave, or attacked another commentator's audience. Nine decision rules and all examples come from that reading.
-
-**Version 0.4.** After the pilot, the policing target definition starts with the policing decision, so a comment coded 0 always gets target 0, and rule 7 now covers gender words aimed at people in the case. Both changes came from disagreements between the two pilot passes.
